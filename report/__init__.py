@@ -1972,6 +1972,8 @@ button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible
   flex-shrink: 0;
   align-self: center;
   margin-left: 0;
+  cursor: pointer;
+  user-select: none;
   font-family: 'Stardos Stencil', 'Impact', sans-serif;
   font-size: 0.96rem;
   font-weight: 700;
@@ -1997,6 +1999,14 @@ button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible
     0 1px 3px rgba(165, 38, 48, 0.22);
   transform: rotate(-4.75deg);
   transform-origin: 50% 50%;
+}
+html.easter-invert-colors {
+  filter: invert(1) hue-rotate(180deg);
+}
+html.easter-invert-colors img,
+html.easter-invert-colors iframe,
+html.easter-invert-colors .master-header-badge {
+  filter: invert(1) hue-rotate(180deg);
 }
 @media (max-width: 560px) {
   .master-header-badge {
@@ -9796,6 +9806,25 @@ document.addEventListener('DOMContentLoaded', function() {
   })();
   var btnDlDev = document.getElementById('dev-label-suggestion-download-btn');
   if (btnDlDev) btnDlDev.addEventListener('click', function() { downloadLabelSuggestionsJson(); });
+  (function initDeclassifiedInvertEasterEgg() {
+    var DECLASS_CLICKS = 5;
+    var declassClicks = 0;
+    var declassResetTimer = null;
+    function registerDeclassifiedClick() {
+      declassClicks += 1;
+      if (declassResetTimer) clearTimeout(declassResetTimer);
+      declassResetTimer = setTimeout(function() { declassClicks = 0; declassResetTimer = null; }, 4500);
+      if (declassClicks < DECLASS_CLICKS) return;
+      declassClicks = 0;
+      if (declassResetTimer) { clearTimeout(declassResetTimer); declassResetTimer = null; }
+      document.documentElement.classList.toggle('easter-invert-colors');
+    }
+    document.addEventListener('click', function(e) {
+      var badge = e.target.closest && e.target.closest('.master-header-badge');
+      if (!badge) return;
+      registerDeclassifiedClick();
+    });
+  })();
   refreshAllCyrillicKeyboards();
   document.addEventListener('click', function(e) {
     var btn = e.target.closest && e.target.closest('[data-doc-nav]');
