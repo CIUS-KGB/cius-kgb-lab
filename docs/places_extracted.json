@@ -3,19 +3,19 @@
   "places": [
     {
       "name": "Ukraine",
-      "count": 76
-    },
-    {
-      "name": "Soviet Union",
-      "count": 70
+      "count": 74
     },
     {
       "name": "Kyiv",
+      "count": 70
+    },
+    {
+      "name": "Soviet Union",
       "count": 69
     },
     {
       "name": "United States",
-      "count": 52
+      "count": 53
     },
     {
       "name": "Odesa",
@@ -340,13 +340,13 @@
         "entry_rus": "…Ивано-Франковской – 53…",
         "count": 1,
         "lang": "both",
-        "offset": 946,
+        "offset": 943,
         "length": 15,
-        "offset_eng": 946,
+        "offset_eng": 943,
         "length_eng": 15,
         "offset_rus": 1101,
         "length_rus": 17,
-        "mention_id": "1249-80-83-541"
+        "mention_id": "1249-80-83-540"
       }
     ],
     "United States": [
@@ -758,9 +758,9 @@
         "entry_rus": "…националистических) в США, Канаде, Франции…",
         "count": 1,
         "lang": "both",
-        "offset": 6683,
+        "offset": 6675,
         "length": 3,
-        "offset_eng": 6683,
+        "offset_eng": 6675,
         "length_eng": 3,
         "offset_rus": 6548,
         "length_rus": 3,
@@ -774,9 +774,9 @@
         "entry_rus": "…правящими кругами США и их…",
         "count": 1,
         "lang": "both",
-        "offset": 8028,
+        "offset": 8016,
         "length": 13,
-        "offset_eng": 8028,
+        "offset_eng": 8016,
         "length_eng": 13,
         "offset_rus": 7811,
         "length_rus": 3,
@@ -790,9 +790,9 @@
         "entry_rus": "…ФРГ. В США и Канаде…",
         "count": 1,
         "lang": "both",
-        "offset": 6778,
+        "offset": 6770,
         "length": 4,
-        "offset_eng": 6778,
+        "offset_eng": 6770,
         "length_eng": 4,
         "offset_rus": 6608,
         "length_rus": 3,
@@ -850,15 +850,47 @@
         "doc_id": "1249-0046-0047",
         "row_index": -1,
         "place": "United States",
+        "entry_eng": "…of the USA (Operation “Pharisees…",
+        "entry_rus": "…руководством ЦРУ США антисоветской кампании…",
+        "count": 1,
+        "lang": "both",
+        "offset": 837,
+        "length": 3,
+        "offset_eng": 837,
+        "length_eng": 3,
+        "offset_rus": 718,
+        "length_rus": 3,
+        "mention_id": "1249-0046-0047-536"
+      },
+      {
+        "doc_id": "1249-0046-0047",
+        "row_index": -1,
+        "place": "United States",
         "entry_eng": "…of the USA and Canada…",
         "entry_rus": "…массовой информации США и Канады…",
         "count": 1,
         "lang": "both",
-        "offset": 745,
+        "offset": 933,
         "length": 3,
-        "offset_eng": 745,
+        "offset_eng": 933,
         "length_eng": 3,
-        "offset_rus": 688,
+        "offset_rus": 909,
+        "length_rus": 3,
+        "mention_id": "1249-0046-0047-537"
+      },
+      {
+        "doc_id": "1249-0046-0047",
+        "row_index": -1,
+        "place": "United States",
+        "entry_eng": "…of the U.S. Congressional commission…",
+        "entry_rus": "…комиссии конгресса США “по изучению…",
+        "count": 1,
+        "lang": "both",
+        "offset": 1084,
+        "length": 4,
+        "offset_eng": 1084,
+        "length_eng": 4,
+        "offset_rus": 1075,
         "length_rus": 3,
         "mention_id": "1249-0046-0047-538"
       },
@@ -866,33 +898,17 @@
         "doc_id": "1249-0046-0047",
         "row_index": -1,
         "place": "United States",
-        "entry_eng": "…of the U.S. Congressional Commission…",
-        "entry_rus": "…комиссии конгресса США “по изучению…",
-        "count": 1,
-        "lang": "both",
-        "offset": 903,
-        "length": 4,
-        "offset_eng": 903,
-        "length_eng": 4,
-        "offset_rus": 852,
-        "length_rus": 3,
-        "mention_id": "1249-0046-0047-539"
-      },
-      {
-        "doc_id": "1249-0046-0047",
-        "row_index": -1,
-        "place": "United States",
-        "entry_eng": "…of the U.S. Congressional Commission…",
+        "entry_eng": "…of the U.S. Congressional commission…",
         "entry_rus": "…гг.\" конгресса США вместе с…",
         "count": 1,
         "lang": "both",
-        "offset": 2659,
+        "offset": 3002,
         "length": 4,
-        "offset_eng": 2659,
+        "offset_eng": 3002,
         "length_eng": 4,
-        "offset_rus": 2455,
+        "offset_rus": 2843,
         "length_rus": 3,
-        "mention_id": "1249-0046-0047-540"
+        "mention_id": "1249-0046-0047-539"
       },
       {
         "doc_id": "1249-80-83",
@@ -902,13 +918,13 @@
         "entry_rus": "…Из США – 37…",
         "count": 1,
         "lang": "both",
-        "offset": 1713,
+        "offset": 1710,
         "length": 3,
-        "offset_eng": 1713,
+        "offset_eng": 1710,
         "length_eng": 3,
         "offset_rus": 1808,
         "length_rus": 3,
-        "mention_id": "1249-80-83-584"
+        "mention_id": "1249-80-83-583"
       },
       {
         "doc_id": "1256",
@@ -924,7 +940,7 @@
         "length_eng": 3,
         "offset_rus": 1370,
         "length_rus": 3,
-        "mention_id": "1256-594"
+        "mention_id": "1256-593"
       },
       {
         "doc_id": "1262_149-150",
@@ -940,7 +956,7 @@
         "length_eng": 3,
         "offset_rus": 2090,
         "length_rus": 3,
-        "mention_id": "1262_149-150-600"
+        "mention_id": "1262_149-150-599"
       },
       {
         "doc_id": "1262_149-150",
@@ -956,7 +972,7 @@
         "length_eng": 3,
         "offset_rus": 2190,
         "length_rus": 3,
-        "mention_id": "1262_149-150-601"
+        "mention_id": "1262_149-150-600"
       },
       {
         "doc_id": "1262_198-200",
@@ -972,7 +988,7 @@
         "length_eng": 3,
         "offset_rus": 965,
         "length_rus": 3,
-        "mention_id": "1262_198-200-628"
+        "mention_id": "1262_198-200-627"
       },
       {
         "doc_id": "1262_198-200",
@@ -988,7 +1004,7 @@
         "length_eng": 3,
         "offset_rus": 5912,
         "length_rus": 3,
-        "mention_id": "1262_198-200-629"
+        "mention_id": "1262_198-200-628"
       },
       {
         "doc_id": "1262_198-200",
@@ -1004,7 +1020,7 @@
         "length_eng": 4,
         "offset_rus": 1477,
         "length_rus": 3,
-        "mention_id": "1262_198-200-630"
+        "mention_id": "1262_198-200-629"
       },
       {
         "doc_id": "1262_198-200",
@@ -1020,7 +1036,7 @@
         "length_eng": 4,
         "offset_rus": 2526,
         "length_rus": 3,
-        "mention_id": "1262_198-200-631"
+        "mention_id": "1262_198-200-630"
       },
       {
         "doc_id": "1262_198-200",
@@ -1036,7 +1052,7 @@
         "length_eng": 4,
         "offset_rus": 4347,
         "length_rus": 3,
-        "mention_id": "1262_198-200-632"
+        "mention_id": "1262_198-200-631"
       },
       {
         "doc_id": "1262_28-32",
@@ -1052,7 +1068,7 @@
         "length_eng": 13,
         "offset_rus": 6960,
         "length_rus": 3,
-        "mention_id": "1262_28-32-637"
+        "mention_id": "1262_28-32-636"
       },
       {
         "doc_id": "1262_28-32",
@@ -1068,7 +1084,7 @@
         "length_eng": 13,
         "offset_rus": 7658,
         "length_rus": 3,
-        "mention_id": "1262_28-32-638"
+        "mention_id": "1262_28-32-637"
       },
       {
         "doc_id": "1262_28-32",
@@ -1084,7 +1100,7 @@
         "length_eng": 4,
         "offset_rus": 1212,
         "length_rus": 3,
-        "mention_id": "1262_28-32-639"
+        "mention_id": "1262_28-32-638"
       },
       {
         "doc_id": "1262_28-32",
@@ -1100,7 +1116,7 @@
         "length_eng": 13,
         "offset_rus": 1372,
         "length_rus": 3,
-        "mention_id": "1262_28-32-640"
+        "mention_id": "1262_28-32-639"
       },
       {
         "doc_id": "1262_28-32",
@@ -1116,7 +1132,7 @@
         "length_eng": 4,
         "offset_rus": 1901,
         "length_rus": 3,
-        "mention_id": "1262_28-32-641"
+        "mention_id": "1262_28-32-640"
       },
       {
         "doc_id": "1262_28-32",
@@ -1132,7 +1148,7 @@
         "length_eng": 4,
         "offset_rus": 2409,
         "length_rus": 3,
-        "mention_id": "1262_28-32-642"
+        "mention_id": "1262_28-32-641"
       },
       {
         "doc_id": "1262_28-32",
@@ -1148,7 +1164,7 @@
         "length_eng": 4,
         "offset_rus": 2622,
         "length_rus": 3,
-        "mention_id": "1262_28-32-643"
+        "mention_id": "1262_28-32-642"
       },
       {
         "doc_id": "1262_28-32",
@@ -1164,7 +1180,7 @@
         "length_eng": 4,
         "offset_rus": 3617,
         "length_rus": 7,
-        "mention_id": "1262_28-32-644"
+        "mention_id": "1262_28-32-643"
       },
       {
         "doc_id": "1262_28-32",
@@ -1180,7 +1196,7 @@
         "length_eng": 4,
         "offset_rus": 6069,
         "length_rus": 3,
-        "mention_id": "1262_28-32-645"
+        "mention_id": "1262_28-32-644"
       }
     ],
     "Khmelnytskyi": [
@@ -1196,7 +1212,7 @@
         "length": 12,
         "offset_eng": 5871,
         "length_eng": 12,
-        "offset_rus": 5687,
+        "offset_rus": 5685,
         "length_rus": 11,
         "mention_id": "1127-5"
       },
@@ -1212,7 +1228,7 @@
         "length": 12,
         "offset_eng": 5994,
         "length_eng": 12,
-        "offset_rus": 5687,
+        "offset_rus": 5685,
         "length_rus": 11,
         "mention_id": "1127-6"
       },
@@ -1228,7 +1244,7 @@
         "length": 12,
         "offset_eng": 6737,
         "length_eng": 12,
-        "offset_rus": 6437,
+        "offset_rus": 6435,
         "length_rus": 11,
         "mention_id": "1127-7"
       },
@@ -1244,7 +1260,7 @@
         "length": 12,
         "offset_eng": 6958,
         "length_eng": 12,
-        "offset_rus": 6548,
+        "offset_rus": 6546,
         "length_rus": 12,
         "mention_id": "1127-8"
       }
@@ -1255,7 +1271,7 @@
         "row_index": -1,
         "place": "Zaporizhzhia",
         "entry_eng": "…Zaporizhzhia — 11…",
-        "entry_rus": "…Запорожской - II…",
+        "entry_rus": "…Запорожской - 11…",
         "count": 1,
         "lang": "both",
         "offset": 1052,
@@ -1271,7 +1287,7 @@
         "row_index": -1,
         "place": "Zaporizhzhia",
         "entry_eng": "…Zaporizhzhia — 317…",
-        "entry_rus": "…Запорожской - II…",
+        "entry_rus": "…Запорожской - 11…",
         "count": 1,
         "lang": "both",
         "offset": 1259,
@@ -1498,13 +1514,13 @@
         "entry_rus": "…Запорожской – 36…",
         "count": 1,
         "lang": "both",
-        "offset": 975,
+        "offset": 972,
         "length": 12,
-        "offset_eng": 975,
+        "offset_eng": 972,
         "length_eng": 12,
         "offset_rus": 1125,
         "length_rus": 11,
-        "mention_id": "1249-80-83-543"
+        "mention_id": "1249-80-83-542"
       },
       {
         "doc_id": "1249-80-83",
@@ -1514,13 +1530,13 @@
         "entry_rus": "…Запорожье – 869…",
         "count": 1,
         "lang": "both",
-        "offset": 1416,
+        "offset": 1413,
         "length": 12,
-        "offset_eng": 1416,
+        "offset_eng": 1413,
         "length_eng": 12,
         "offset_rus": 1536,
         "length_rus": 9,
-        "mention_id": "1249-80-83-544"
+        "mention_id": "1249-80-83-543"
       },
       {
         "doc_id": "1249-80-83",
@@ -1530,13 +1546,13 @@
         "entry_rus": "…Запорожской – 4…",
         "count": 1,
         "lang": "both",
-        "offset": 1875,
+        "offset": 1872,
         "length": 12,
-        "offset_eng": 1875,
+        "offset_eng": 1872,
         "length_eng": 12,
         "offset_rus": 1975,
         "length_rus": 11,
-        "mention_id": "1249-80-83-545"
+        "mention_id": "1249-80-83-544"
       }
     ],
     "Simferopol": [
@@ -1676,13 +1692,13 @@
         "entry_rus": "…Симферополе – 532…",
         "count": 1,
         "lang": "both",
-        "offset": 1436,
+        "offset": 1433,
         "length": 10,
-        "offset_eng": 1436,
+        "offset_eng": 1433,
         "length_eng": 10,
         "offset_rus": 1553,
         "length_rus": 11,
-        "mention_id": "1249-80-83-547"
+        "mention_id": "1249-80-83-546"
       }
     ],
     "Berdychiv": [
@@ -1698,7 +1714,7 @@
         "length": 9,
         "offset_eng": 4399,
         "length_eng": 9,
-        "offset_rus": 4381,
+        "offset_rus": 4379,
         "length_rus": 13,
         "mention_id": "1127-12"
       }
@@ -1716,7 +1732,7 @@
         "length": 9,
         "offset_eng": 6264,
         "length_eng": 9,
-        "offset_rus": 6046,
+        "offset_rus": 6044,
         "length_rus": 7,
         "mention_id": "1127-13"
       },
@@ -1732,7 +1748,7 @@
         "length": 9,
         "offset_eng": 6576,
         "length_eng": 9,
-        "offset_rus": 6307,
+        "offset_rus": 6305,
         "length_rus": 9,
         "mention_id": "1127-14"
       },
@@ -1748,7 +1764,7 @@
         "length": 9,
         "offset_eng": 6751,
         "length_eng": 9,
-        "offset_rus": 6450,
+        "offset_rus": 6448,
         "length_rus": 9,
         "mention_id": "1127-15"
       },
@@ -1764,7 +1780,7 @@
         "length": 9,
         "offset_eng": 6972,
         "length_eng": 9,
-        "offset_rus": 6562,
+        "offset_rus": 6560,
         "length_rus": 10,
         "mention_id": "1127-16"
       }
@@ -1782,7 +1798,7 @@
         "length": 8,
         "offset_eng": 4343,
         "length_eng": 8,
-        "offset_rus": 4330,
+        "offset_rus": 4328,
         "length_rus": 11,
         "mention_id": "1127-17"
       },
@@ -1798,7 +1814,7 @@
         "length": 8,
         "offset_eng": 6766,
         "length_eng": 8,
-        "offset_rus": 6575,
+        "offset_rus": 6573,
         "length_rus": 12,
         "mention_id": "1127-18"
       },
@@ -1814,7 +1830,7 @@
         "length": 8,
         "offset_eng": 6987,
         "length_eng": 8,
-        "offset_rus": 6575,
+        "offset_rus": 6573,
         "length_rus": 12,
         "mention_id": "1127-19"
       },
@@ -2228,13 +2244,13 @@
         "entry_rus": "…Донецке – 2 202…",
         "count": 1,
         "lang": "both",
-        "offset": 1385,
+        "offset": 1382,
         "length": 7,
-        "offset_eng": 1385,
+        "offset_eng": 1382,
         "length_eng": 7,
         "offset_rus": 1503,
         "length_rus": 7,
-        "mention_id": "1249-80-83-548"
+        "mention_id": "1249-80-83-547"
       }
     ],
     "Kharkiv": [
@@ -2298,7 +2314,7 @@
         "length": 7,
         "offset_eng": 7045,
         "length_eng": 7,
-        "offset_rus": 6662,
+        "offset_rus": 6660,
         "length_rus": 7,
         "mention_id": "1127-26"
       },
@@ -2314,7 +2330,7 @@
         "length": 7,
         "offset_eng": 7832,
         "length_eng": 7,
-        "offset_rus": 7480,
+        "offset_rus": 7478,
         "length_rus": 12,
         "mention_id": "1127-27"
       },
@@ -2726,13 +2742,13 @@
         "entry_rus": "…Харьковской – 33…",
         "count": 1,
         "lang": "both",
-        "offset": 1001,
+        "offset": 998,
         "length": 7,
-        "offset_eng": 1001,
+        "offset_eng": 998,
         "length_eng": 7,
         "offset_rus": 1143,
         "length_rus": 11,
-        "mention_id": "1249-80-83-551"
+        "mention_id": "1249-80-83-550"
       },
       {
         "doc_id": "1249-80-83",
@@ -2742,13 +2758,13 @@
         "entry_rus": "…Харькове – 4 194…",
         "count": 1,
         "lang": "both",
-        "offset": 1353,
+        "offset": 1350,
         "length": 7,
-        "offset_eng": 1353,
+        "offset_eng": 1350,
         "length_eng": 7,
         "offset_rus": 1469,
         "length_rus": 8,
-        "mention_id": "1249-80-83-552"
+        "mention_id": "1249-80-83-551"
       }
     ],
     "Kherson": [
@@ -2904,13 +2920,13 @@
         "entry_rus": "…Херсонской – 4…",
         "count": 1,
         "lang": "both",
-        "offset": 1893,
+        "offset": 1890,
         "length": 7,
-        "offset_eng": 1893,
+        "offset_eng": 1890,
         "length_eng": 7,
         "offset_rus": 1992,
         "length_rus": 10,
-        "mention_id": "1249-80-83-553"
+        "mention_id": "1249-80-83-552"
       }
     ],
     "Toronto": [
@@ -3024,7 +3040,7 @@
         "length_eng": 7,
         "offset_rus": 5612,
         "length_rus": 7,
-        "mention_id": "1262_198-200-614"
+        "mention_id": "1262_198-200-613"
       },
       {
         "doc_id": "1262_28-32",
@@ -3040,7 +3056,7 @@
         "length_eng": 7,
         "offset_rus": 6752,
         "length_rus": 7,
-        "mention_id": "1262_28-32-650"
+        "mention_id": "1262_28-32-649"
       }
     ],
     "Ukraine": [
@@ -3120,7 +3136,7 @@
         "length": 7,
         "offset_eng": 4879,
         "length_eng": 7,
-        "offset_rus": 4784,
+        "offset_rus": 4782,
         "length_rus": 7,
         "mention_id": "1127-36"
       },
@@ -3136,7 +3152,7 @@
         "length": 7,
         "offset_eng": 5819,
         "length_eng": 7,
-        "offset_rus": 5642,
+        "offset_rus": 5640,
         "length_rus": 7,
         "mention_id": "1127-37"
       },
@@ -3152,7 +3168,7 @@
         "length": 7,
         "offset_eng": 6947,
         "length_eng": 7,
-        "offset_rus": 6606,
+        "offset_rus": 6604,
         "length_rus": 7,
         "mention_id": "1127-38"
       },
@@ -3692,9 +3708,9 @@
         "entry_rus": "…Путешествие по Украине\", \"Лемковские судьбы…",
         "count": 1,
         "lang": "both",
-        "offset": 6889,
+        "offset": 6881,
         "length": 7,
-        "offset_eng": 6889,
+        "offset_eng": 6881,
         "length_eng": 7,
         "offset_rus": 6711,
         "length_rus": 7,
@@ -3708,9 +3724,9 @@
         "entry_rus": "…Вести с Украины\" и \"Ньюс…",
         "count": 1,
         "lang": "both",
-        "offset": 7220,
+        "offset": 7208,
         "length": 7,
-        "offset_eng": 7220,
+        "offset_eng": 7208,
         "length_eng": 7,
         "offset_rus": 6931,
         "length_rus": 7,
@@ -3724,9 +3740,9 @@
         "entry_rus": "…жизни. Обществом \"Украина\" издано и…",
         "count": 1,
         "lang": "both",
-        "offset": 7695,
+        "offset": 7683,
         "length": 7,
-        "offset_eng": 7695,
+        "offset_eng": 7683,
         "length_eng": 7,
         "offset_rus": 7503,
         "length_rus": 7,
@@ -3740,9 +3756,9 @@
         "entry_rus": "…достижения Советской Украины, разоблачающие ведущиеся…",
         "count": 1,
         "lang": "both",
-        "offset": 7846,
+        "offset": 7834,
         "length": 7,
-        "offset_eng": 7846,
+        "offset_eng": 7834,
         "length_eng": 7,
         "offset_rus": 7648,
         "length_rus": 7,
@@ -3756,9 +3772,9 @@
         "entry_rus": "…свободы человека\", \"Украина сегодня\", 5…",
         "count": 1,
         "lang": "both",
-        "offset": 8107,
+        "offset": 8095,
         "length": 7,
-        "offset_eng": 8107,
+        "offset_eng": 8095,
         "length_eng": 7,
         "offset_rus": 7897,
         "length_rus": 7,
@@ -3772,9 +3788,9 @@
         "entry_rus": "…взаимопонимания\", \"Общество Украина\", \"Приглашаем в…",
         "count": 1,
         "lang": "both",
-        "offset": 8216,
+        "offset": 8204,
         "length": 7,
-        "offset_eng": 8216,
+        "offset_eng": 8204,
         "length_eng": 7,
         "offset_rus": 8022,
         "length_rus": 7,
@@ -3788,9 +3804,9 @@
         "entry_rus": "…взаимопонимания\", \"Общество Украина\", \"Приглашаем в…",
         "count": 1,
         "lang": "both",
-        "offset": 8258,
+        "offset": 8246,
         "length": 7,
-        "offset_eng": 8258,
+        "offset_eng": 8246,
         "length_eng": 7,
         "offset_rus": 8022,
         "length_rus": 7,
@@ -3832,17 +3848,33 @@
         "doc_id": "1249-0046-0047",
         "row_index": -1,
         "place": "Ukraine",
-        "entry_eng": "…Ukrainian SSR, Ukraine, USSR 65…",
-        "entry_rus": "…Ukrainian SSR, Ukraine, USSR 65…",
+        "entry_eng": "…famine in Ukraine in 1932…",
+        "entry_rus": "…голода на Украине в 1932-1933…",
         "count": 1,
         "lang": "both",
-        "offset": 77,
+        "offset": 743,
         "length": 7,
-        "offset_eng": 77,
+        "offset_eng": 743,
         "length_eng": 7,
-        "offset_rus": 83,
+        "offset_rus": 794,
         "length_rus": 7,
         "mention_id": "1249-0046-0047-528"
+      },
+      {
+        "doc_id": "1249-0046-0047",
+        "row_index": -1,
+        "place": "Ukraine",
+        "entry_eng": "…famine in Ukraine,” and the…",
+        "entry_rus": "…голоде на Украине\" и лжесвидетелей…",
+        "count": 1,
+        "lang": "both",
+        "offset": 1153,
+        "length": 7,
+        "offset_eng": 1153,
+        "length_eng": 7,
+        "offset_rus": 1112,
+        "length_rus": 7,
+        "mention_id": "1249-0046-0047-529"
       },
       {
         "doc_id": "1249-0046-0047",
@@ -3852,61 +3884,13 @@
         "entry_rus": "…голода на Украине в 1932-1933…",
         "count": 1,
         "lang": "both",
-        "offset": 634,
+        "offset": 3082,
         "length": 7,
-        "offset_eng": 634,
+        "offset_eng": 3082,
         "length_eng": 7,
-        "offset_rus": 576,
-        "length_rus": 7,
-        "mention_id": "1249-0046-0047-529"
-      },
-      {
-        "doc_id": "1249-0046-0047",
-        "row_index": -1,
-        "place": "Ukraine",
-        "entry_eng": "…famine in Ukraine,” and reveal…",
-        "entry_rus": "…голоде на Украине\" и лжесвидетелей…",
-        "count": 1,
-        "lang": "both",
-        "offset": 972,
-        "length": 7,
-        "offset_eng": 972,
-        "length_eng": 7,
-        "offset_rus": 889,
+        "offset_rus": 2808,
         "length_rus": 7,
         "mention_id": "1249-0046-0047-530"
-      },
-      {
-        "doc_id": "1249-0046-0047",
-        "row_index": -1,
-        "place": "Ukraine",
-        "entry_eng": "…in the Ukraine in 1932…",
-        "entry_rus": "…голода на Украине в 1932-1933…",
-        "count": 1,
-        "lang": "both",
-        "offset": 2743,
-        "length": 7,
-        "offset_eng": 2743,
-        "length_eng": 7,
-        "offset_rus": 2420,
-        "length_rus": 7,
-        "mention_id": "1249-0046-0047-531"
-      },
-      {
-        "doc_id": "1249-0046-0047",
-        "row_index": -1,
-        "place": "Ukraine",
-        "entry_eng": "…Party of Ukraine Shcherbitskii, V…",
-        "entry_rus": "…Комитет Компартии Украины Щербицкий В…",
-        "count": 1,
-        "lang": "both",
-        "offset": 188,
-        "length": 7,
-        "offset_eng": 188,
-        "length_eng": 7,
-        "offset_rus": 179,
-        "length_rus": 7,
-        "mention_id": "1249-0046-0047-532"
       },
       {
         "doc_id": "1249-80-83",
@@ -3916,13 +3900,13 @@
         "entry_rus": "…Party of Ukraine General Department…",
         "count": 1,
         "lang": "both",
-        "offset": 1109,
+        "offset": 1106,
         "length": 7,
-        "offset_eng": 1109,
+        "offset_eng": 1106,
         "length_eng": 7,
         "offset_rus": 1249,
         "length_rus": 7,
-        "mention_id": "1249-80-83-585"
+        "mention_id": "1249-80-83-584"
       },
       {
         "doc_id": "1249-80-83",
@@ -3932,13 +3916,13 @@
         "entry_rus": "…обком Компартии Украины информирован. ПРЕДСЕДАТЕЛЬ…",
         "count": 1,
         "lang": "both",
-        "offset": 5835,
+        "offset": 5828,
         "length": 7,
-        "offset_eng": 5835,
+        "offset_eng": 5828,
         "length_eng": 7,
         "offset_rus": 5711,
         "length_rus": 7,
-        "mention_id": "1249-80-83-586"
+        "mention_id": "1249-80-83-585"
       },
       {
         "doc_id": "1256",
@@ -3954,7 +3938,7 @@
         "length_eng": 7,
         "offset_rus": 2049,
         "length_rus": 7,
-        "mention_id": "1256-590"
+        "mention_id": "1256-589"
       },
       {
         "doc_id": "1256",
@@ -3970,7 +3954,7 @@
         "length_eng": 7,
         "offset_rus": 242,
         "length_rus": 7,
-        "mention_id": "1256-591"
+        "mention_id": "1256-590"
       },
       {
         "doc_id": "1262_149-150",
@@ -3986,7 +3970,7 @@
         "length_eng": 7,
         "offset_rus": 1296,
         "length_rus": 7,
-        "mention_id": "1262_149-150-595"
+        "mention_id": "1262_149-150-594"
       },
       {
         "doc_id": "1262_149-150",
@@ -4002,7 +3986,7 @@
         "length_eng": 7,
         "offset_rus": 355,
         "length_rus": 7,
-        "mention_id": "1262_149-150-596"
+        "mention_id": "1262_149-150-595"
       },
       {
         "doc_id": "1262_149-150",
@@ -4018,7 +4002,7 @@
         "length_eng": 7,
         "offset_rus": 1782,
         "length_rus": 7,
-        "mention_id": "1262_149-150-597"
+        "mention_id": "1262_149-150-596"
       },
       {
         "doc_id": "1262_198-200",
@@ -4034,7 +4018,7 @@
         "length_eng": 7,
         "offset_rus": 1272,
         "length_rus": 7,
-        "mention_id": "1262_198-200-615"
+        "mention_id": "1262_198-200-614"
       },
       {
         "doc_id": "1262_198-200",
@@ -4050,7 +4034,7 @@
         "length_eng": 7,
         "offset_rus": 1560,
         "length_rus": 7,
-        "mention_id": "1262_198-200-616"
+        "mention_id": "1262_198-200-615"
       },
       {
         "doc_id": "1262_198-200",
@@ -4066,7 +4050,7 @@
         "length_eng": 7,
         "offset_rus": 3091,
         "length_rus": 7,
-        "mention_id": "1262_198-200-617"
+        "mention_id": "1262_198-200-616"
       },
       {
         "doc_id": "1262_198-200",
@@ -4082,7 +4066,7 @@
         "length_eng": 7,
         "offset_rus": 3297,
         "length_rus": 7,
-        "mention_id": "1262_198-200-618"
+        "mention_id": "1262_198-200-617"
       },
       {
         "doc_id": "1262_198-200",
@@ -4098,7 +4082,7 @@
         "length_eng": 7,
         "offset_rus": 5228,
         "length_rus": 7,
-        "mention_id": "1262_198-200-619"
+        "mention_id": "1262_198-200-618"
       },
       {
         "doc_id": "1262_198-200",
@@ -4114,7 +4098,7 @@
         "length_eng": 7,
         "offset_rus": 6460,
         "length_rus": 7,
-        "mention_id": "1262_198-200-620"
+        "mention_id": "1262_198-200-619"
       },
       {
         "doc_id": "1262_198-200",
@@ -4130,7 +4114,7 @@
         "length_eng": 7,
         "offset_rus": 348,
         "length_rus": 7,
-        "mention_id": "1262_198-200-621"
+        "mention_id": "1262_198-200-620"
       },
       {
         "doc_id": "1262_198-200",
@@ -4146,7 +4130,7 @@
         "length_eng": 7,
         "offset_rus": 2258,
         "length_rus": 7,
-        "mention_id": "1262_198-200-622"
+        "mention_id": "1262_198-200-621"
       },
       {
         "doc_id": "1262_28-32",
@@ -4162,7 +4146,7 @@
         "length_eng": 7,
         "offset_rus": 510,
         "length_rus": 7,
-        "mention_id": "1262_28-32-651"
+        "mention_id": "1262_28-32-650"
       },
       {
         "doc_id": "1262_28-32",
@@ -4178,7 +4162,7 @@
         "length_eng": 7,
         "offset_rus": 5424,
         "length_rus": 7,
-        "mention_id": "1262_28-32-652"
+        "mention_id": "1262_28-32-651"
       },
       {
         "doc_id": "1262_28-32",
@@ -4194,7 +4178,7 @@
         "length_eng": 7,
         "offset_rus": 5424,
         "length_rus": 7,
-        "mention_id": "1262_28-32-653"
+        "mention_id": "1262_28-32-652"
       },
       {
         "doc_id": "1262_28-32",
@@ -4210,7 +4194,7 @@
         "length_eng": 7,
         "offset_rus": 6486,
         "length_rus": 7,
-        "mention_id": "1262_28-32-654"
+        "mention_id": "1262_28-32-653"
       },
       {
         "doc_id": "1262_28-32",
@@ -4226,7 +4210,7 @@
         "length_eng": 7,
         "offset_rus": 6901,
         "length_rus": 7,
-        "mention_id": "1262_28-32-655"
+        "mention_id": "1262_28-32-654"
       },
       {
         "doc_id": "1262_28-32",
@@ -4242,7 +4226,7 @@
         "length_eng": 7,
         "offset_rus": 8605,
         "length_rus": 7,
-        "mention_id": "1262_28-32-656"
+        "mention_id": "1262_28-32-655"
       },
       {
         "doc_id": "1262_28-32",
@@ -4258,7 +4242,7 @@
         "length_eng": 7,
         "offset_rus": 109,
         "length_rus": 7,
-        "mention_id": "1262_28-32-657"
+        "mention_id": "1262_28-32-656"
       }
     ],
     "Canada": [
@@ -4322,7 +4306,7 @@
         "length": 6,
         "offset_eng": 3773,
         "length_eng": 6,
-        "offset_rus": 3794,
+        "offset_rus": 3792,
         "length_rus": 6,
         "mention_id": "1127-42"
       },
@@ -4590,9 +4574,9 @@
         "entry_rus": "…в США, Канаде, Франции, Бельгии…",
         "count": 1,
         "lang": "both",
-        "offset": 6688,
+        "offset": 6680,
         "length": 6,
-        "offset_eng": 6688,
+        "offset_eng": 6680,
         "length_eng": 6,
         "offset_rus": 6553,
         "length_rus": 6,
@@ -4606,9 +4590,9 @@
         "entry_rus": "…США и Канаде изданы книги…",
         "count": 1,
         "lang": "both",
-        "offset": 6787,
+        "offset": 6779,
         "length": 6,
-        "offset_eng": 6787,
+        "offset_eng": 6779,
         "length_eng": 6,
         "offset_rus": 6614,
         "length_rus": 6,
@@ -4634,17 +4618,17 @@
         "doc_id": "1249-0046-0047",
         "row_index": -1,
         "place": "Canada",
-        "entry_eng": "…USA and Canada well-argued materials…",
+        "entry_eng": "…USA and Canada, well-argued materials…",
         "entry_rus": "…США и Канады были продвинуты…",
         "count": 1,
         "lang": "both",
-        "offset": 753,
+        "offset": 941,
         "length": 6,
-        "offset_eng": 753,
+        "offset_eng": 941,
         "length_eng": 6,
-        "offset_rus": 694,
+        "offset_rus": 915,
         "length_rus": 6,
-        "mention_id": "1249-0046-0047-533"
+        "mention_id": "1249-0046-0047-531"
       },
       {
         "doc_id": "1249-80-83",
@@ -4654,13 +4638,13 @@
         "entry_rus": "…Канады – 23…",
         "count": 1,
         "lang": "both",
-        "offset": 1761,
+        "offset": 1758,
         "length": 6,
-        "offset_eng": 1761,
+        "offset_eng": 1758,
         "length_eng": 6,
         "offset_rus": 1856,
         "length_rus": 6,
-        "mention_id": "1249-80-83-554"
+        "mention_id": "1249-80-83-553"
       },
       {
         "doc_id": "1249-80-83",
@@ -4670,13 +4654,13 @@
         "entry_rus": "…проживающих в Канаде нацистских пособников…",
         "count": 1,
         "lang": "both",
-        "offset": 2209,
+        "offset": 2206,
         "length": 6,
-        "offset_eng": 2209,
+        "offset_eng": 2206,
         "length_eng": 6,
         "offset_rus": 2269,
         "length_rus": 6,
-        "mention_id": "1249-80-83-555"
+        "mention_id": "1249-80-83-554"
       },
       {
         "doc_id": "1249-80-83",
@@ -4686,13 +4670,13 @@
         "entry_rus": "…года в Канаде была создана…",
         "count": 1,
         "lang": "both",
-        "offset": 2455,
+        "offset": 2448,
         "length": 6,
-        "offset_eng": 2455,
+        "offset_eng": 2448,
         "length_eng": 6,
         "offset_rus": 2518,
         "length_rus": 6,
-        "mention_id": "1249-80-83-556"
+        "mention_id": "1249-80-83-555"
       },
       {
         "doc_id": "1262_198-200",
@@ -4708,7 +4692,7 @@
         "length_eng": 6,
         "offset_rus": 5565,
         "length_rus": 6,
-        "mention_id": "1262_198-200-623"
+        "mention_id": "1262_198-200-622"
       },
       {
         "doc_id": "1262_198-200",
@@ -4724,7 +4708,7 @@
         "length_eng": 6,
         "offset_rus": 5795,
         "length_rus": 6,
-        "mention_id": "1262_198-200-624"
+        "mention_id": "1262_198-200-623"
       },
       {
         "doc_id": "1262_28-32",
@@ -4740,7 +4724,7 @@
         "length_eng": 6,
         "offset_rus": 1906,
         "length_rus": 6,
-        "mention_id": "1262_28-32-658"
+        "mention_id": "1262_28-32-657"
       },
       {
         "doc_id": "1262_28-32",
@@ -4756,7 +4740,7 @@
         "length_eng": 6,
         "offset_rus": 2627,
         "length_rus": 6,
-        "mention_id": "1262_28-32-659"
+        "mention_id": "1262_28-32-658"
       },
       {
         "doc_id": "1262_28-32",
@@ -4772,7 +4756,7 @@
         "length_eng": 6,
         "offset_rus": 3762,
         "length_rus": 6,
-        "mention_id": "1262_28-32-660"
+        "mention_id": "1262_28-32-659"
       },
       {
         "doc_id": "1262_28-32",
@@ -4788,7 +4772,7 @@
         "length_eng": 6,
         "offset_rus": 6136,
         "length_rus": 6,
-        "mention_id": "1262_28-32-661"
+        "mention_id": "1262_28-32-660"
       },
       {
         "doc_id": "1262_28-32",
@@ -4804,7 +4788,7 @@
         "length_eng": 6,
         "offset_rus": 6709,
         "length_rus": 6,
-        "mention_id": "1262_28-32-662"
+        "mention_id": "1262_28-32-661"
       },
       {
         "doc_id": "1262_28-32",
@@ -4820,7 +4804,7 @@
         "length_eng": 6,
         "offset_rus": 8335,
         "length_rus": 6,
-        "mention_id": "1262_28-32-663"
+        "mention_id": "1262_28-32-662"
       }
     ],
     "France": [
@@ -4960,9 +4944,9 @@
         "entry_rus": "…США, Канаде, Франции, Бельгии, Аргентине…",
         "count": 1,
         "lang": "both",
-        "offset": 6696,
+        "offset": 6688,
         "length": 6,
-        "offset_eng": 6696,
+        "offset_eng": 6688,
         "length_eng": 6,
         "offset_rus": 6561,
         "length_rus": 7,
@@ -4992,13 +4976,13 @@
         "entry_rus": "…Панамы и Франции (по 1…",
         "count": 1,
         "lang": "both",
-        "offset": 1610,
+        "offset": 1607,
         "length": 6,
-        "offset_eng": 1610,
+        "offset_eng": 1607,
         "length_eng": 6,
         "offset_rus": 1711,
         "length_rus": 7,
-        "mention_id": "1249-80-83-557"
+        "mention_id": "1249-80-83-556"
       },
       {
         "doc_id": "1249-80-83",
@@ -5008,13 +4992,13 @@
         "entry_rus": "…Панамы и Франции (по 1…",
         "count": 1,
         "lang": "both",
-        "offset": 1748,
+        "offset": 1745,
         "length": 6,
-        "offset_eng": 1748,
+        "offset_eng": 1745,
         "length_eng": 6,
         "offset_rus": 1711,
         "length_rus": 7,
-        "mention_id": "1249-80-83-558"
+        "mention_id": "1249-80-83-557"
       }
     ],
     "Moscow": [
@@ -5128,7 +5112,7 @@
         "length_eng": 6,
         "offset_rus": 2046,
         "length_rus": 6,
-        "mention_id": "1262_198-200-625"
+        "mention_id": "1262_198-200-624"
       },
       {
         "doc_id": "1262_198-200",
@@ -5144,7 +5128,7 @@
         "length_eng": 6,
         "offset_rus": 2046,
         "length_rus": 6,
-        "mention_id": "1262_198-200-626"
+        "mention_id": "1262_198-200-625"
       }
     ],
     "Japan": [
@@ -5370,7 +5354,7 @@
         "length": 5,
         "offset_eng": 4936,
         "length_eng": 5,
-        "offset_rus": 4836,
+        "offset_rus": 4834,
         "length_rus": 6,
         "mention_id": "1127-51"
       },
@@ -5386,7 +5370,7 @@
         "length": 5,
         "offset_eng": 5437,
         "length_eng": 5,
-        "offset_rus": 5335,
+        "offset_rus": 5333,
         "length_rus": 8,
         "mention_id": "1127-52"
       },
@@ -5894,13 +5878,13 @@
         "entry_rus": "…самолетов; в Одессе – 2 (военно-морской…",
         "count": 1,
         "lang": "both",
-        "offset": 648,
+        "offset": 645,
         "length": 5,
-        "offset_eng": 648,
+        "offset_eng": 645,
         "length_eng": 5,
         "offset_rus": 807,
         "length_rus": 6,
-        "mention_id": "1249-80-83-559"
+        "mention_id": "1249-80-83-558"
       },
       {
         "doc_id": "1249-80-83",
@@ -5910,13 +5894,13 @@
         "entry_rus": "…Одессе – 3 076…",
         "count": 1,
         "lang": "both",
-        "offset": 1370,
+        "offset": 1367,
         "length": 5,
-        "offset_eng": 1370,
+        "offset_eng": 1367,
         "length_eng": 5,
         "offset_rus": 1487,
         "length_rus": 6,
-        "mention_id": "1249-80-83-560"
+        "mention_id": "1249-80-83-559"
       },
       {
         "doc_id": "1249-80-83",
@@ -5926,13 +5910,13 @@
         "entry_rus": "…Одессе – 3 076…",
         "count": 1,
         "lang": "both",
-        "offset": 1514,
+        "offset": 1511,
         "length": 5,
-        "offset_eng": 1514,
+        "offset_eng": 1511,
         "length_eng": 5,
         "offset_rus": 1487,
         "length_rus": 6,
-        "mention_id": "1249-80-83-561"
+        "mention_id": "1249-80-83-560"
       },
       {
         "doc_id": "1249-80-83",
@@ -5942,13 +5926,13 @@
         "entry_rus": "…Одессе – 44…",
         "count": 1,
         "lang": "both",
-        "offset": 1680,
+        "offset": 1677,
         "length": 5,
-        "offset_eng": 1680,
+        "offset_eng": 1677,
         "length_eng": 5,
         "offset_rus": 1779,
         "length_rus": 6,
-        "mention_id": "1249-80-83-562"
+        "mention_id": "1249-80-83-561"
       },
       {
         "doc_id": "1249-80-83",
@@ -5958,13 +5942,13 @@
         "entry_rus": "…Адмирал Нахимов\" Одесская область 30…",
         "count": 1,
         "lang": "both",
-        "offset": 3891,
+        "offset": 3884,
         "length": 5,
-        "offset_eng": 3891,
+        "offset_eng": 3884,
         "length_eng": 5,
         "offset_rus": 3941,
         "length_rus": 8,
-        "mention_id": "1249-80-83-563"
+        "mention_id": "1249-80-83-562"
       }
     ],
     "Kyiv": [
@@ -6076,7 +6060,7 @@
         "length": 4,
         "offset_eng": 7201,
         "length_eng": 4,
-        "offset_rus": 6823,
+        "offset_rus": 6821,
         "length_rus": 9,
         "mention_id": "1127-59"
       },
@@ -6900,33 +6884,49 @@
         "doc_id": "1249-0046-0047",
         "row_index": -1,
         "place": "Kyiv",
-        "entry_eng": "…consul in Kyiv a British…",
-        "entry_rus": "…консул в Киеве связанный со…",
+        "entry_eng": "…March 1987 Kyiv No. 65…",
+        "entry_rus": "…г. г. Киев №65 Нетаємно…",
         "count": 1,
         "lang": "both",
-        "offset": 1070,
+        "offset": 195,
         "length": 4,
-        "offset_eng": 1070,
+        "offset_eng": 195,
         "length_eng": 4,
-        "offset_rus": 958,
+        "offset_rus": 192,
+        "length_rus": 4,
+        "mention_id": "1249-0046-0047-532"
+      },
+      {
+        "doc_id": "1249-0046-0047",
+        "row_index": -1,
+        "place": "Kyiv",
+        "entry_eng": "…consul in Kyiv, a British…",
+        "entry_rus": "…консул в Киеве, связанный со…",
+        "count": 1,
+        "lang": "both",
+        "offset": 1281,
+        "length": 4,
+        "offset_eng": 1281,
+        "length_eng": 4,
+        "offset_rus": 1234,
         "length_rus": 5,
-        "mention_id": "1249-0046-0047-534"
+        "mention_id": "1249-0046-0047-533"
       },
       {
         "doc_id": "1249-80-83",
         "row_index": -1,
         "place": "Kyiv",
-        "entry_eng": "…31 1987 Kyiv No. 82…",
+        "entry_eng": "…March 1987 Kyiv No. 82…",
         "entry_rus": "…г. г. Киев №82/св…",
         "count": 1,
         "lang": "both",
-        "offset": 73,
+        "offset": 70,
         "length": 4,
-        "offset_eng": 73,
+        "offset_eng": 70,
         "length_eng": 4,
         "offset_rus": 201,
         "length_rus": 4,
-        "mention_id": "1249-80-83-565"
+        "mention_id": "1249-80-83-564"
       },
       {
         "doc_id": "1249-80-83",
@@ -6936,13 +6936,13 @@
         "entry_rus": "…3 в Киеве – первый секретарь…",
         "count": 1,
         "lang": "both",
-        "offset": 459,
+        "offset": 456,
         "length": 4,
-        "offset_eng": 459,
+        "offset_eng": 456,
         "length_eng": 4,
         "offset_rus": 653,
         "length_rus": 5,
-        "mention_id": "1249-80-83-566"
+        "mention_id": "1249-80-83-565"
       },
       {
         "doc_id": "1249-80-83",
@@ -6952,13 +6952,13 @@
         "entry_rus": "…3 в Киеве – первый секретарь…",
         "count": 1,
         "lang": "both",
-        "offset": 776,
+        "offset": 773,
         "length": 4,
-        "offset_eng": 776,
+        "offset_eng": 773,
         "length_eng": 4,
         "offset_rus": 653,
         "length_rus": 5,
-        "mention_id": "1249-80-83-567"
+        "mention_id": "1249-80-83-566"
       },
       {
         "doc_id": "1249-80-83",
@@ -6968,13 +6968,13 @@
         "entry_rus": "…того, в Киеве находится атташе…",
         "count": 1,
         "lang": "both",
-        "offset": 928,
+        "offset": 925,
         "length": 4,
-        "offset_eng": 928,
+        "offset_eng": 925,
         "length_eng": 4,
         "offset_rus": 937,
         "length_rus": 5,
-        "mention_id": "1249-80-83-568"
+        "mention_id": "1249-80-83-567"
       },
       {
         "doc_id": "1249-80-83",
@@ -6984,13 +6984,13 @@
         "entry_rus": "…в Киеве – 5 157…",
         "count": 1,
         "lang": "both",
-        "offset": 1339,
+        "offset": 1336,
         "length": 4,
-        "offset_eng": 1339,
+        "offset_eng": 1336,
         "length_eng": 4,
         "offset_rus": 1454,
         "length_rus": 5,
-        "mention_id": "1249-80-83-569"
+        "mention_id": "1249-80-83-568"
       },
       {
         "doc_id": "1249-80-83",
@@ -7000,13 +7000,13 @@
         "entry_rus": "…Киеве – 216…",
         "count": 1,
         "lang": "both",
-        "offset": 1668,
+        "offset": 1665,
         "length": 4,
-        "offset_eng": 1668,
+        "offset_eng": 1665,
         "length_eng": 4,
         "offset_rus": 1766,
         "length_rus": 5,
-        "mention_id": "1249-80-83-570"
+        "mention_id": "1249-80-83-569"
       },
       {
         "doc_id": "1249-80-83",
@@ -7016,13 +7016,13 @@
         "entry_rus": "…Киеве – 216…",
         "count": 1,
         "lang": "both",
-        "offset": 1906,
+        "offset": 1903,
         "length": 4,
-        "offset_eng": 1906,
+        "offset_eng": 1903,
         "length_eng": 4,
         "offset_rus": 1766,
         "length_rus": 5,
-        "mention_id": "1249-80-83-571"
+        "mention_id": "1249-80-83-570"
       },
       {
         "doc_id": "1262_149-150",
@@ -7038,7 +7038,7 @@
         "length_eng": 4,
         "offset_rus": 181,
         "length_rus": 4,
-        "mention_id": "1262_149-150-598"
+        "mention_id": "1262_149-150-597"
       },
       {
         "doc_id": "1262_149-150",
@@ -7054,7 +7054,7 @@
         "length_eng": 4,
         "offset_rus": 773,
         "length_rus": 5,
-        "mention_id": "1262_149-150-599"
+        "mention_id": "1262_149-150-598"
       },
       {
         "doc_id": "1262_198-200",
@@ -7070,7 +7070,7 @@
         "length_eng": 4,
         "offset_rus": 178,
         "length_rus": 4,
-        "mention_id": "1262_198-200-627"
+        "mention_id": "1262_198-200-626"
       }
     ],
     "Lviv": [
@@ -7514,13 +7514,13 @@
         "entry_rus": "…Львове – 1 167…",
         "count": 1,
         "lang": "both",
-        "offset": 1402,
+        "offset": 1399,
         "length": 4,
-        "offset_eng": 1402,
+        "offset_eng": 1399,
         "length_eng": 4,
         "offset_rus": 1520,
         "length_rus": 6,
-        "mention_id": "1249-80-83-572"
+        "mention_id": "1249-80-83-571"
       },
       {
         "doc_id": "1249-80-83",
@@ -7530,13 +7530,13 @@
         "entry_rus": "…Львове – 18.…",
         "count": 1,
         "lang": "both",
-        "offset": 1692,
+        "offset": 1689,
         "length": 4,
-        "offset_eng": 1692,
+        "offset_eng": 1689,
         "length_eng": 4,
         "offset_rus": 1792,
         "length_rus": 6,
-        "mention_id": "1249-80-83-573"
+        "mention_id": "1249-80-83-572"
       },
       {
         "doc_id": "1249-80-83",
@@ -7546,13 +7546,13 @@
         "entry_rus": "…Львове – 18.…",
         "count": 1,
         "lang": "both",
-        "offset": 1858,
+        "offset": 1855,
         "length": 4,
-        "offset_eng": 1858,
+        "offset_eng": 1855,
         "length_eng": 4,
         "offset_rus": 1792,
         "length_rus": 6,
-        "mention_id": "1249-80-83-574"
+        "mention_id": "1249-80-83-573"
       }
     ],
     "Soviet Union": [
@@ -7584,7 +7584,7 @@
         "length": 4,
         "offset_eng": 6866,
         "length_eng": 4,
-        "offset_rus": 7515,
+        "offset_rus": 7513,
         "length_rus": 4,
         "mention_id": "1127-63"
       },
@@ -7600,7 +7600,7 @@
         "length": 4,
         "offset_eng": 7869,
         "length_eng": 4,
-        "offset_rus": 7515,
+        "offset_rus": 7513,
         "length_rus": 4,
         "mention_id": "1127-64"
       },
@@ -8156,9 +8156,9 @@
         "entry_rus": "…выдворенных из СССР отщепенцев. В…",
         "count": 1,
         "lang": "both",
-        "offset": 6482,
+        "offset": 6474,
         "length": 4,
-        "offset_eng": 6482,
+        "offset_eng": 6474,
         "length_eng": 4,
         "offset_rus": 6335,
         "length_rus": 4,
@@ -8172,9 +8172,9 @@
         "entry_rus": "…указаний КГБ СССР нами разработан…",
         "count": 1,
         "lang": "both",
-        "offset": 9124,
+        "offset": 9112,
         "length": 4,
-        "offset_eng": 9124,
+        "offset_eng": 9112,
         "length_eng": 4,
         "offset_rus": 8856,
         "length_rus": 4,
@@ -8188,9 +8188,9 @@
         "entry_rus": "…В КГБ СССР доложено. ПРЕДСЕДАТЕЛЬ…",
         "count": 1,
         "lang": "both",
-        "offset": 9394,
+        "offset": 9382,
         "length": 4,
-        "offset_eng": 9394,
+        "offset_eng": 9382,
         "length_eng": 4,
         "offset_rus": 9089,
         "length_rus": 4,
@@ -8296,49 +8296,33 @@
         "doc_id": "1249-0046-0047",
         "row_index": -1,
         "place": "Soviet Union",
-        "entry_eng": "…SSR, Ukraine, USSR 65 Unclassified…",
-        "entry_rus": "…SSR, Ukraine, USSR 65 Unclassified…",
-        "count": 1,
-        "lang": "both",
-        "offset": 86,
-        "length": 4,
-        "offset_eng": 86,
-        "length_eng": 4,
-        "offset_rus": 92,
-        "length_rus": 4,
-        "mention_id": "1249-0046-0047-535"
-      },
-      {
-        "doc_id": "1249-0046-0047",
-        "row_index": -1,
-        "place": "Soviet Union",
-        "entry_eng": "…of the USSR is carrying…",
+        "entry_eng": "…of the USSR, is carrying…",
         "entry_rus": "…с КГБ СССР осуществляются специальные…",
         "count": 1,
         "lang": "both",
-        "offset": 448,
+        "offset": 612,
         "length": 4,
-        "offset_eng": 448,
+        "offset_eng": 612,
         "length_eng": 4,
-        "offset_rus": 402,
+        "offset_rus": 594,
         "length_rus": 4,
-        "mention_id": "1249-0046-0047-536"
+        "mention_id": "1249-0046-0047-534"
       },
       {
         "doc_id": "1249-0046-0047",
         "row_index": -1,
         "place": "Soviet Union",
-        "entry_eng": "…of the USSR is assisting…",
+        "entry_eng": "…of the USSR, is assisting…",
         "entry_rus": "…с КГБ СССР оказывает содействие…",
         "count": 1,
         "lang": "both",
-        "offset": 2451,
+        "offset": 2810,
         "length": 4,
-        "offset_eng": 2451,
+        "offset_eng": 2810,
         "length_eng": 4,
-        "offset_rus": 2199,
+        "offset_rus": 2585,
         "length_rus": 4,
-        "mention_id": "1249-0046-0047-537"
+        "mention_id": "1249-0046-0047-535"
       },
       {
         "doc_id": "1249-80-83",
@@ -8348,13 +8332,13 @@
         "entry_rus": "…объединение Минавиапрома СССР по вопросу…",
         "count": 1,
         "lang": "both",
-        "offset": 573,
+        "offset": 570,
         "length": 4,
-        "offset_eng": 573,
+        "offset_eng": 570,
         "length_eng": 4,
         "offset_rus": 770,
         "length_rus": 4,
-        "mention_id": "1249-80-83-576"
+        "mention_id": "1249-80-83-575"
       },
       {
         "doc_id": "1249-80-83",
@@ -8364,13 +8348,13 @@
         "entry_rus": "…полученные из СССР и других…",
         "count": 1,
         "lang": "both",
-        "offset": 3537,
+        "offset": 3530,
         "length": 4,
-        "offset_eng": 3537,
+        "offset_eng": 3530,
         "length_eng": 4,
         "offset_rus": 3618,
         "length_rus": 4,
-        "mention_id": "1249-80-83-577"
+        "mention_id": "1249-80-83-576"
       },
       {
         "doc_id": "1249-80-83",
@@ -8380,13 +8364,13 @@
         "entry_rus": "…полученные из СССР и других…",
         "count": 1,
         "lang": "both",
-        "offset": 3764,
+        "offset": 3757,
         "length": 4,
-        "offset_eng": 3764,
+        "offset_eng": 3757,
         "length_eng": 4,
         "offset_rus": 3618,
         "length_rus": 4,
-        "mention_id": "1249-80-83-578"
+        "mention_id": "1249-80-83-577"
       },
       {
         "doc_id": "1249-80-83",
@@ -8396,13 +8380,13 @@
         "entry_rus": "…Верховного суда СССР, рассмотрев уголовное…",
         "count": 1,
         "lang": "both",
-        "offset": 4009,
+        "offset": 4002,
         "length": 4,
-        "offset_eng": 4009,
+        "offset_eng": 4002,
         "length_eng": 4,
         "offset_rus": 4037,
         "length_rus": 4,
-        "mention_id": "1249-80-83-579"
+        "mention_id": "1249-80-83-578"
       },
       {
         "doc_id": "1249-80-83",
@@ -8412,13 +8396,13 @@
         "entry_rus": "…морского флота СССР по подбору…",
         "count": 1,
         "lang": "both",
-        "offset": 5032,
+        "offset": 5025,
         "length": 4,
-        "offset_eng": 5032,
+        "offset_eng": 5025,
         "length_eng": 4,
         "offset_rus": 4987,
         "length_rus": 4,
-        "mention_id": "1249-80-83-580"
+        "mention_id": "1249-80-83-579"
       },
       {
         "doc_id": "1249-80-83",
@@ -8428,13 +8412,13 @@
         "entry_rus": "…бассейна, Регистра СССР, о несостоятельности…",
         "count": 1,
         "lang": "both",
-        "offset": 5396,
+        "offset": 5389,
         "length": 4,
-        "offset_eng": 5396,
+        "offset_eng": 5389,
         "length_eng": 4,
         "offset_rus": 5345,
         "length_rus": 4,
-        "mention_id": "1249-80-83-581"
+        "mention_id": "1249-80-83-580"
       },
       {
         "doc_id": "1249-80-83",
@@ -8444,13 +8428,13 @@
         "entry_rus": "…контролируется. КГБ СССР доложено, обком…",
         "count": 1,
         "lang": "both",
-        "offset": 5758,
+        "offset": 5751,
         "length": 4,
-        "offset_eng": 5758,
+        "offset_eng": 5751,
         "length_eng": 4,
         "offset_rus": 5680,
         "length_rus": 4,
-        "mention_id": "1249-80-83-582"
+        "mention_id": "1249-80-83-581"
       },
       {
         "doc_id": "1256",
@@ -8466,7 +8450,7 @@
         "length_eng": 4,
         "offset_rus": 1704,
         "length_rus": 4,
-        "mention_id": "1256-592"
+        "mention_id": "1256-591"
       },
       {
         "doc_id": "1256",
@@ -8482,7 +8466,7 @@
         "length_eng": 4,
         "offset_rus": 1704,
         "length_rus": 4,
-        "mention_id": "1256-593"
+        "mention_id": "1256-592"
       },
       {
         "doc_id": "1262_198-200",
@@ -8498,7 +8482,7 @@
         "length_eng": 4,
         "offset_rus": 769,
         "length_rus": 4,
-        "mention_id": "1262_198-200-603"
+        "mention_id": "1262_198-200-602"
       },
       {
         "doc_id": "1262_198-200",
@@ -8514,7 +8498,7 @@
         "length_eng": 4,
         "offset_rus": 1040,
         "length_rus": 4,
-        "mention_id": "1262_198-200-604"
+        "mention_id": "1262_198-200-603"
       },
       {
         "doc_id": "1262_198-200",
@@ -8530,7 +8514,7 @@
         "length_eng": 12,
         "offset_rus": 1862,
         "length_rus": 4,
-        "mention_id": "1262_198-200-605"
+        "mention_id": "1262_198-200-604"
       },
       {
         "doc_id": "1262_198-200",
@@ -8546,7 +8530,7 @@
         "length_eng": 4,
         "offset_rus": 1862,
         "length_rus": 4,
-        "mention_id": "1262_198-200-606"
+        "mention_id": "1262_198-200-605"
       },
       {
         "doc_id": "1262_198-200",
@@ -8562,7 +8546,7 @@
         "length_eng": 4,
         "offset_rus": 2503,
         "length_rus": 4,
-        "mention_id": "1262_198-200-607"
+        "mention_id": "1262_198-200-606"
       },
       {
         "doc_id": "1262_198-200",
@@ -8578,7 +8562,7 @@
         "length_eng": 4,
         "offset_rus": 2652,
         "length_rus": 4,
-        "mention_id": "1262_198-200-608"
+        "mention_id": "1262_198-200-607"
       },
       {
         "doc_id": "1262_198-200",
@@ -8594,7 +8578,7 @@
         "length_eng": 4,
         "offset_rus": 3141,
         "length_rus": 4,
-        "mention_id": "1262_198-200-609"
+        "mention_id": "1262_198-200-608"
       },
       {
         "doc_id": "1262_198-200",
@@ -8610,7 +8594,7 @@
         "length_eng": 4,
         "offset_rus": 4284,
         "length_rus": 4,
-        "mention_id": "1262_198-200-610"
+        "mention_id": "1262_198-200-609"
       },
       {
         "doc_id": "1262_198-200",
@@ -8626,7 +8610,7 @@
         "length_eng": 12,
         "offset_rus": 4284,
         "length_rus": 4,
-        "mention_id": "1262_198-200-611"
+        "mention_id": "1262_198-200-610"
       },
       {
         "doc_id": "1262_28-32",
@@ -8642,7 +8626,7 @@
         "length_eng": 4,
         "offset_rus": 783,
         "length_rus": 4,
-        "mention_id": "1262_28-32-664"
+        "mention_id": "1262_28-32-663"
       },
       {
         "doc_id": "1262_28-32",
@@ -8658,7 +8642,7 @@
         "length_eng": 4,
         "offset_rus": 7104,
         "length_rus": 4,
-        "mention_id": "1262_28-32-665"
+        "mention_id": "1262_28-32-664"
       },
       {
         "doc_id": "1262_28-32",
@@ -8674,7 +8658,7 @@
         "length_eng": 4,
         "offset_rus": 9798,
         "length_rus": 4,
-        "mention_id": "1262_28-32-666"
+        "mention_id": "1262_28-32-665"
       }
     ],
     "Germany": [
@@ -8878,9 +8862,9 @@
         "entry_rus": "…Аргентине, Австралии, ФРГ. В США…",
         "count": 1,
         "lang": "both",
-        "offset": 6762,
+        "offset": 6754,
         "length": 7,
-        "offset_eng": 6762,
+        "offset_eng": 6754,
         "length_eng": 7,
         "offset_rus": 6601,
         "length_rus": 3,
@@ -8910,13 +8894,13 @@
         "entry_rus": "…ФРГ – 333…",
         "count": 1,
         "lang": "both",
-        "offset": 1737,
+        "offset": 1734,
         "length": 3,
-        "offset_eng": 1737,
+        "offset_eng": 1734,
         "length_eng": 3,
         "offset_rus": 1831,
         "length_rus": 3,
-        "mention_id": "1249-80-83-583"
+        "mention_id": "1249-80-83-582"
       }
     ],
     "Dnipro": [
@@ -9170,13 +9154,13 @@
         "entry_rus": "…Ильичевском и Ждановском портах – 5…",
         "count": 1,
         "lang": "both",
-        "offset": 1537,
+        "offset": 1534,
         "length": 7,
-        "offset_eng": 1537,
+        "offset_eng": 1534,
         "length_eng": 7,
         "offset_rus": 1639,
         "length_rus": 10,
-        "mention_id": "1249-80-83-587"
+        "mention_id": "1249-80-83-586"
       }
     ],
     "Kropyvnytskyi": [
@@ -9283,7 +9267,7 @@
         "row_index": -1,
         "place": "Luhansk",
         "entry_eng": "…Voroshilovhrad – 11…",
-        "entry_rus": "…Ворошиловградской - II…",
+        "entry_rus": "…Ворошиловградской - 11…",
         "count": 1,
         "lang": "both",
         "offset": 1564,
@@ -9508,15 +9492,15 @@
         "doc_id": "1249-0046-0047",
         "row_index": -1,
         "place": "United Kingdom",
-        "entry_eng": "…published in England of the…",
+        "entry_eng": "…published in England, R. Conquest…",
         "entry_rus": "…изданной в Англии книги \"Жатва…",
         "count": 1,
         "lang": "both",
-        "offset": 1283,
+        "offset": 1596,
         "length": 7,
-        "offset_eng": 1283,
+        "offset_eng": 1596,
         "length_eng": 7,
-        "offset_rus": 1152,
+        "offset_rus": 1497,
         "length_rus": 6,
         "mention_id": "1249-0046-0047-527"
       },
@@ -9528,13 +9512,13 @@
         "entry_rus": "…под флагами Англии, Италии, Кипра…",
         "count": 1,
         "lang": "both",
-        "offset": 1574,
+        "offset": 1571,
         "length": 7,
-        "offset_eng": 1574,
+        "offset_eng": 1571,
         "length_eng": 7,
         "offset_rus": 1679,
         "length_rus": 6,
-        "mention_id": "1249-80-83-549"
+        "mention_id": "1249-80-83-548"
       },
       {
         "doc_id": "1249-80-83",
@@ -9544,13 +9528,13 @@
         "entry_rus": "…под флагами Англии, Италии, Кипра…",
         "count": 1,
         "lang": "both",
-        "offset": 1723,
+        "offset": 1720,
         "length": 7,
-        "offset_eng": 1723,
+        "offset_eng": 1720,
         "length_eng": 7,
         "offset_rus": 1679,
         "length_rus": 6,
-        "mention_id": "1249-80-83-550"
+        "mention_id": "1249-80-83-549"
       },
       {
         "doc_id": "1262_149-150",
@@ -9566,7 +9550,7 @@
         "length_eng": 7,
         "offset_rus": 808,
         "length_rus": 6,
-        "mention_id": "1262_149-150-602"
+        "mention_id": "1262_149-150-601"
       },
       {
         "doc_id": "1262_28-32",
@@ -9582,7 +9566,7 @@
         "length_eng": 14,
         "offset_rus": 1629,
         "length_rus": 14,
-        "mention_id": "1262_28-32-633"
+        "mention_id": "1262_28-32-632"
       },
       {
         "doc_id": "1262_28-32",
@@ -9598,7 +9582,7 @@
         "length_eng": 7,
         "offset_rus": 2636,
         "length_rus": 6,
-        "mention_id": "1262_28-32-634"
+        "mention_id": "1262_28-32-633"
       },
       {
         "doc_id": "1262_28-32",
@@ -9614,7 +9598,7 @@
         "length_eng": 14,
         "offset_rus": 9819,
         "length_rus": 6,
-        "mention_id": "1262_28-32-635"
+        "mention_id": "1262_28-32-634"
       },
       {
         "doc_id": "1262_28-32",
@@ -9630,7 +9614,7 @@
         "length_eng": 7,
         "offset_rus": 2044,
         "length_rus": 14,
-        "mention_id": "1262_28-32-636"
+        "mention_id": "1262_28-32-635"
       }
     ],
     "India": [
@@ -9786,13 +9770,13 @@
         "entry_rus": "…секретарь посольства Индии С. Чандер…",
         "count": 1,
         "lang": "both",
-        "offset": 691,
+        "offset": 688,
         "length": 5,
-        "offset_eng": 691,
+        "offset_eng": 688,
         "length_eng": 5,
         "offset_rus": 689,
         "length_rus": 5,
-        "mention_id": "1249-80-83-589"
+        "mention_id": "1249-80-83-588"
       }
     ],
     "Moldova": [
@@ -10154,13 +10138,13 @@
         "entry_rus": "…в Одесском, Ильичевском и Ждановском…",
         "count": 1,
         "lang": "both",
-        "offset": 1521,
+        "offset": 1518,
         "length": 10,
-        "offset_eng": 1521,
+        "offset_eng": 1518,
         "length_eng": 10,
         "offset_rus": 1625,
         "length_rus": 11,
-        "mention_id": "1249-80-83-546"
+        "mention_id": "1249-80-83-545"
       }
     ],
     "Chernihiv": [
@@ -10422,13 +10406,13 @@
         "entry_rus": "…в Ялте – 1 151…",
         "count": 1,
         "lang": "both",
-        "offset": 1653,
+        "offset": 1650,
         "length": 5,
-        "offset_eng": 1653,
+        "offset_eng": 1650,
         "length_eng": 5,
         "offset_rus": 1752,
         "length_rus": 4,
-        "mention_id": "1249-80-83-564"
+        "mention_id": "1249-80-83-563"
       }
     ],
     "Kryvyi Rih": [
@@ -10508,9 +10492,9 @@
         "entry_rus": "…Канаде, Франции, Бельгии, Аргентине, Австралии…",
         "count": 1,
         "lang": "both",
-        "offset": 6704,
+        "offset": 6696,
         "length": 7,
-        "offset_eng": 6704,
+        "offset_eng": 6696,
         "length_eng": 7,
         "offset_rus": 6570,
         "length_rus": 7,
@@ -10676,13 +10660,13 @@
         "entry_rus": "…в Сумской области – 524…",
         "count": 1,
         "lang": "both",
-        "offset": 909,
+        "offset": 906,
         "length": 4,
-        "offset_eng": 909,
+        "offset_eng": 906,
         "length_eng": 4,
         "offset_rus": 1063,
         "length_rus": 7,
-        "mention_id": "1249-80-83-575"
+        "mention_id": "1249-80-83-574"
       }
     ],
     "Washington": [
@@ -10732,7 +10716,7 @@
         "length_eng": 10,
         "offset_rus": 4845,
         "length_rus": 10,
-        "mention_id": "1262_198-200-612"
+        "mention_id": "1262_198-200-611"
       },
       {
         "doc_id": "1262_198-200",
@@ -10748,7 +10732,7 @@
         "length_eng": 10,
         "offset_rus": 5847,
         "length_rus": 10,
-        "mention_id": "1262_198-200-613"
+        "mention_id": "1262_198-200-612"
       }
     ],
     "Lutsk": [
@@ -10894,9 +10878,9 @@
         "entry_rus": "…Бельгии, Аргентине, Австралии, ФРГ. В…",
         "count": 1,
         "lang": "both",
-        "offset": 6724,
+        "offset": 6716,
         "length": 9,
-        "offset_eng": 6724,
+        "offset_eng": 6716,
         "length_eng": 9,
         "offset_rus": 6590,
         "length_rus": 9,
@@ -10916,7 +10900,7 @@
         "length_eng": 9,
         "offset_rus": 1647,
         "length_rus": 9,
-        "mention_id": "1262_28-32-646"
+        "mention_id": "1262_28-32-645"
       },
       {
         "doc_id": "1262_28-32",
@@ -10932,7 +10916,7 @@
         "length_eng": 9,
         "offset_rus": 1914,
         "length_rus": 9,
-        "mention_id": "1262_28-32-647"
+        "mention_id": "1262_28-32-646"
       },
       {
         "doc_id": "1262_28-32",
@@ -10948,7 +10932,7 @@
         "length_eng": 9,
         "offset_rus": 9828,
         "length_rus": 9,
-        "mention_id": "1262_28-32-648"
+        "mention_id": "1262_28-32-647"
       }
     ],
     "Novorossiysk": [
@@ -10960,13 +10944,13 @@
         "entry_rus": "…спасательной службы Новороссийского порта. Негативных…",
         "count": 1,
         "lang": "both",
-        "offset": 5467,
+        "offset": 5460,
         "length": 12,
-        "offset_eng": 5467,
+        "offset_eng": 5460,
         "length_eng": 12,
         "offset_rus": 5391,
         "length_rus": 15,
-        "mention_id": "1249-80-83-542"
+        "mention_id": "1249-80-83-541"
       }
     ],
     "China": [
@@ -10978,13 +10962,13 @@
         "entry_rus": "…Цзинзинь - посещение китайских стажеров и…",
         "count": 1,
         "lang": "both",
-        "offset": 844,
+        "offset": 841,
         "length": 7,
-        "offset_eng": 844,
+        "offset_eng": 841,
         "length_eng": 7,
         "offset_rus": 999,
         "length_rus": 9,
-        "mention_id": "1249-80-83-588"
+        "mention_id": "1249-80-83-587"
       }
     ],
     "Winnipeg": [
@@ -11002,7 +10986,7 @@
         "length_eng": 8,
         "offset_rus": 6789,
         "length_rus": 8,
-        "mention_id": "1262_28-32-649"
+        "mention_id": "1262_28-32-648"
       }
     ],
     "Israel": [
@@ -11020,10 +11004,10 @@
         "length_eng": 6,
         "offset_rus": 1926,
         "length_rus": 7,
-        "mention_id": "1262_28-32-667"
+        "mention_id": "1262_28-32-666"
       }
     ]
   },
-  "total_mentions": 667,
+  "total_mentions": 666,
   "unique_places": 58
 }

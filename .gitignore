@@ -33,6 +33,9 @@ nul
 !data/input/.gitkeep
 !data/ground_truth/.gitkeep
 
+# Local editorial log (translation/transcription fixes) — do not publish
+/local/
+
 # Confidential / internal agent docs — keep locally; never publish
 /AGENTS.md
 /docs/agents/

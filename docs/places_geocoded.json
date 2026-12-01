@@ -2,7 +2,7 @@
   "places": [
     {
       "name": "Ukraine",
-      "count": 76,
+      "count": 74,
       "coords": [
         48.3794,
         31.1656
@@ -10,17 +10,8 @@
       "source": "static"
     },
     {
-      "name": "Soviet Union",
-      "count": 70,
-      "coords": [
-        61.5,
-        69.0
-      ],
-      "source": "static"
-    },
-    {
       "name": "Kyiv",
-      "count": 69,
+      "count": 70,
       "coords": [
         50.4501,
         30.5234
@@ -28,8 +19,17 @@
       "source": "static"
     },
     {
+      "name": "Soviet Union",
+      "count": 69,
+      "coords": [
+        61.5,
+        69.0
+      ],
+      "source": "static"
+    },
+    {
       "name": "United States",
-      "count": 52,
+      "count": 53,
       "coords": [
         39.8283,
         -98.5795
