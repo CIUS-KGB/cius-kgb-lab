@@ -22,6 +22,8 @@ EXACT = {
 SUBS = [
     (re.compile(r"\bdivitions\b"), "subdivisions"),
     (re.compile(r"\bstripped off\b"), "stripped of"),
+    (re.compile(r"\bfavorable\b", re.I), "favourable"),
+    (re.compile(r"\bfavorably\b", re.I), "favourably"),
 ]
 
 
