@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Places Map Demo — Vozmezdie</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Stardos+Stencil:wght@400;700&display=swap" rel="stylesheet"/>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Crimson Text', Georgia, serif; background: #f5f0e6; color: #4a5568; }
+    .demo-header { padding: 1rem 1.5rem; background: #2d3748; color: #e8e4dc; border-bottom: 1px solid rgba(139,0,0,0.3); }
+    .demo-header h1 { margin: 0; font-size: 1.5rem; font-weight: 600; }
+    .demo-header .badge {
+      display: inline-block;
+      margin-left: 0.55rem;
+      vertical-align: middle;
+      font-family: 'Stardos Stencil', 'Impact', sans-serif;
+      font-size: 0.96rem;
+      font-weight: 700;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      padding: 0.42rem 1.08rem 0.38rem;
+      border-radius: 3px 2px 4px 3px;
+      color: #520f14;
+      background:
+        radial-gradient(ellipse 130% 100% at 28% 0%, rgba(255,252,248,0.96), transparent 54%),
+        linear-gradient(170deg, #fffefb 0%, #f4e6d8 38%, #e2cbb8 100%);
+      border: 2px solid #3f0b12;
+      box-shadow:
+        0 0 0 1px #b42323,
+        0 0 0 5px rgba(254, 226, 226, 0.32),
+        inset 0 1px 1px rgba(255,255,255,0.88),
+        inset 0 -8px 22px rgba(127, 29, 29, 0.11),
+        0 4px 18px rgba(0, 0, 0, 0.38);
+      text-shadow:
+        0 1px 0 rgba(255,255,255,0.52),
+        0 0 3px rgba(82, 15, 20, 0.32),
+        0 2px 8px rgba(0, 0, 0, 0.12);
+      transform: rotate(-4.75deg);
+      transform-origin: 50% 50%;
+    }
+    .demo-header p { margin: 0.5rem 0 0; font-size: 0.9rem; opacity: 0.9; }
+    #map { height: 70vh; min-height: 400px; }
+    .demo-footer { padding: 1rem 1.5rem; font-size: 0.85rem; color: #6b7280; }
+    .demo-footer a { color: #8b7355; }
+    .leaflet-popup-content { margin: 0.5rem 0.75rem; font-family: 'Crimson Text', Georgia, serif; }
+    .leaflet-popup-content strong { color: #8b0000; }
+  </style>
+</head>
+<body>
+  <div class="demo-header">
+    <h1>Places Map <span class="badge">Declassified</span></h1>
+    <p>Places come from passages labelled Places in the documents. Larger markers mean more passages mention that spot. The eyes of the KGB are upon you.</p>
+  </div>
+  <div id="map"></div>
+  <div class="demo-footer">
+    <p>Demo: <code>presentations/demos/places_map_demo.html</code>. Data: <code>data/output/places_geocoded.json</code>. Run <code>python scripts/build_places_map_demo.py</code> to refresh.</p>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script>
+    (function() {
+      var places = [{"name": "Kyiv", "count": 4518, "coords": [50.4501, 30.5234]}, {"name": "Kharkiv", "count": 1402, "coords": [49.9935, 36.2304]}, {"name": "Odesa", "count": 1348, "coords": [46.4825, 30.7233]}, {"name": "Donetsk", "count": 956, "coords": [48.0159, 37.8029]}, {"name": "Lviv", "count": 393, "coords": [49.8397, 24.0297]}, {"name": "Zaporizhzhia", "count": 335, "coords": [47.8388, 35.1396]}, {"name": "Simferopol", "count": 219, "coords": [44.9521, 34.1024]}, {"name": "United States", "count": 84, "coords": [39.8283, -98.5795]}, {"name": "Luhansk", "count": 46, "coords": [48.5671, 39.3171]}, {"name": "Dnipro", "count": 33, "coords": [48.4647, 35.0462]}, {"name": "Canada", "count": 27, "coords": [56.1304, -106.3468]}, {"name": "Ivano-Frankivsk", "count": 22, "coords": [48.9226, 24.7111]}, {"name": "Kropyvnytskyi", "count": 22, "coords": [48.5132, 32.2597]}, {"name": "Ukraine", "count": 9, "coords": [48.3794, 31.1656]}, {"name": "Germany", "count": 8, "coords": [51.1657, 10.4515]}, {"name": "France", "count": 8, "coords": [46.2276, 2.2137]}, {"name": "Kherson", "count": 6, "coords": [46.6354, 32.6169]}, {"name": "Illichivsk", "count": 6, "coords": [46.305, 30.6545]}, {"name": "Moscow", "count": 5, "coords": [55.7558, 37.6173]}, {"name": "Mariupol", "count": 5, "coords": [47.0971, 37.5434]}, {"name": "Soviet Union", "count": 5, "coords": [55.7558, 37.6173]}, {"name": "Toronto", "count": 4, "coords": [43.6532, -79.3832]}, {"name": "United Kingdom", "count": 4, "coords": [55.3781, -3.436]}, {"name": "England", "count": 4, "coords": [52.3555, -1.1743]}, {"name": "Japan", "count": 3, "coords": [36.2048, 138.2529]}, {"name": "Zhytomyr", "count": 3, "coords": [50.2547, 28.6587]}, {"name": "Khmelnytskyi", "count": 3, "coords": [49.4228, 26.9871]}, {"name": "Vinnytsia", "count": 3, "coords": [49.2328, 28.4681]}, {"name": "Yuzhne", "count": 3, "coords": [46.6228, 31.1033]}, {"name": "Washington", "count": 3, "coords": [38.9072, -77.0369]}, {"name": "Australia", "count": 3, "coords": [-25.2744, 133.7751]}, {"name": "Sokal Raion", "count": 2, "coords": [50.4744, 24.2829]}, {"name": "Chernivtsi", "count": 2, "coords": [48.2917, 25.9352]}, {"name": "Bilhorod-Dnistrovskyi", "count": 2, "coords": [46.1952, 30.3502]}, {"name": "Yuzhny", "count": 2, "coords": [46.6228, 31.1033]}, {"name": "Izmail", "count": 2, "coords": [45.3492, 28.84]}, {"name": "Dnipropetrovsk Oblast", "count": 2, "coords": [48.4647, 35.0462]}, {"name": "Sumy", "count": 2, "coords": [50.9216, 34.8003]}, {"name": "Ivano-Frankivsk region", "count": 2, "coords": [48.9152404, 24.7086412]}, {"name": "Yalta", "count": 2, "coords": [44.5025, 34.1665]}, {"name": "the Soviet Union", "count": 2, "coords": [56.3456965, 43.844463]}, {"name": "the village of Davydkivtsi", "count": 1, "coords": [48.52, 26.48]}, {"name": "Munich", "count": 1, "coords": [48.1351, 11.582]}, {"name": "Krasnosillia", "count": 1, "coords": [48.1167, 24.7167]}, {"name": "the Dardanelles Strait", "count": 1, "coords": [40.2167, 26.4]}, {"name": "Moldova", "count": 1, "coords": [47.4116, 28.3699]}, {"name": "Ivano-Frankivsk Oblast", "count": 1, "coords": [48.9226, 24.7111]}, {"name": "the Dnister basin", "count": 1, "coords": [48.5, 27.0]}, {"name": "Edmonton", "count": 1, "coords": [53.5461, -113.4938]}, {"name": "Montreal", "count": 1, "coords": [45.5017, -73.5673]}, {"name": "Poltava Oblast", "count": 1, "coords": [49.5883, 34.5514]}, {"name": "Moldavian SSR", "count": 1, "coords": [47.4116, 28.3699]}, {"name": "Volyn Oblast", "count": 1, "coords": [50.7472, 25.3254]}, {"name": "Novovolynsk", "count": 1, "coords": [50.5261, 24.1628]}, {"name": "the administrative building", "count": 1, "coords": [-33.7893449, 151.0775477]}, {"name": "Voroshilovhrad Oblast", "count": 1, "coords": [48.5671, 39.3171]}, {"name": "Lutuhyne Raion", "count": 1, "coords": [48.4, 39.2]}, {"name": "Jerusalem", "count": 1, "coords": [31.7683, 35.2137]}, {"name": "Reni", "count": 1, "coords": [45.4564, 28.2828]}, {"name": "Rivne", "count": 1, "coords": [50.6199, 26.2516]}, {"name": "New York", "count": 1, "coords": [40.7127281, -74.0060152]}, {"name": "Philadelphia", "count": 1, "coords": [39.9527237, -75.1635262]}, {"name": "Detroit", "count": 1, "coords": [42.3315509, -83.0466403]}, {"name": "Chicago", "count": 1, "coords": [41.8755616, -87.6244212]}, {"name": "Cleveland", "count": 1, "coords": [41.4996574, -81.6936772]}, {"name": "Pavlohrad", "count": 1, "coords": [48.5333, 35.8667]}, {"name": "(Pavlohrad)", "count": 1, "coords": [48.5316759, 35.8703695]}, {"name": "Belgium", "count": 1, "coords": [50.6402809, 4.6667145]}, {"name": "Argentina", "count": 1, "coords": [-34.9964963, -64.9672817]}, {"name": "Crimea region", "count": 1, "coords": [44.7705724, 34.2293563]}, {"name": "Italy", "count": 1, "coords": [42.6384261, 12.674297]}, {"name": "Cyprus", "count": 1, "coords": [34.9174159, 32.8899027]}, {"name": "Panama", "count": 1, "coords": [8.559559, -81.1308434]}, {"name": "Novorossiysk", "count": 1, "coords": [44.7235, 37.7685]}, {"name": "republic", "count": 1, "coords": [39.8266503, -97.6580834]}, {"name": "Kovalchuk", "count": 1, "coords": [49.3826254, 27.6401969]}, {"name": "Kyivan Rus\u2019", "count": 1, "coords": [50.0078437, 36.2482593]}, {"name": "Israel", "count": 1, "coords": [30.8124247, 34.8594762]}, {"name": "Winnipeg", "count": 1, "coords": [49.8954, -97.1385]}];
+      var counts = places.map(function(p) { return p.count; });
+      var minCount = Math.min.apply(null, counts);
+      var maxCount = Math.max.apply(null, counts);
+
+      function radiusForCount(c) {
+        return 6 + Math.sqrt((c - minCount) / (maxCount - minCount || 1)) * 18;
+      }
+
+      var map = L.map('map').setView([48.5, 31.5], 6);
+      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+        maxZoom: 19
+      }).addTo(map);
+
+      places.forEach(function(p) {
+        var r = radiusForCount(p.count);
+        var circle = L.circleMarker([p.coords[0], p.coords[1]], {
+          radius: r,
+          fillColor: '#8b0000',
+          color: '#4a5568',
+          weight: 1.5,
+          opacity: 0.9,
+          fillOpacity: 0.6
+        }).addTo(map);
+        circle.bindPopup('<strong>' + (p.name || '') + '</strong><br/>' + p.count + ' segment(s)');
+      });
+    })();
+  </script>
+</body>
+</html>

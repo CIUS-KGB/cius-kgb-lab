@@ -1,0 +1,41 @@
+# Data and outputs
+data/input/
+data/ground_truth/
+data/output/*.html
+data/output/*.json
+
+# Tooling
+.pytest_cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+
+# Windows accident: reserved name breaks git (e.g. mistaken shell redirect)
+/nul
+nul
+
+# R / stray outputs at repo root
+/Rplots.pdf
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*~
+
+# Keep dirs (allow empty output for fresh clone)
+!data/output/.gitkeep
+!data/input/.gitkeep
+!data/ground_truth/.gitkeep
+
+# Confidential / internal agent docs — keep locally; never publish
+/AGENTS.md
+/docs/agents/
+/docs/FILTER_DIMMING_INVESTIGATION.md
+/docs/STATISTICS_BRAINSTORM.md
+/docs/R_VISUALIZATIONS.md
