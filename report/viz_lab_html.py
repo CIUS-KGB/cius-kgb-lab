@@ -227,7 +227,7 @@ def viz_lab_visualizations_section(
         <summary data-i18n="viz_config">Configuration</summary>
         <div class="viz-config-body" id="viz-config-body"></div>
       </details>
-      <button type="button" class="viz-open-new-tab-btn" id="viz-open-new-tab" data-i18n="viz_open_new_tab">Open this chart in new tab</button>
+      <button type="button" class="viz-open-new-tab-btn btn btn-secondary" id="viz-open-new-tab" data-i18n="viz_open_new_tab">Open this chart in new tab</button>
     </div>
     <div class="viz-panels">
       <div class="viz-panel" id="viz-wordcloud" data-viz="wordcloud">

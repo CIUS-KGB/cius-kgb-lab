@@ -1858,7 +1858,72 @@ def _head(*, body_attrs: str = "", build_meta: str = "") -> str:
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --archive-cream: #f5f0e6;
+  --archive-paper: #fffef9;
+  --archive-sepia: #8b7355;
+  --archive-red: #8b0000;
+  --archive-red-dark: #6b0000;
+  --archive-ink: #4a5568;
+  --archive-control-h: 2.5rem;
+  --archive-radius: 4px;
+  --archive-focus: rgba(139, 0, 0, 0.45);
+}
 body { font-family: 'Crimson Text', Georgia, serif; line-height: 1.6; color: #4a5568; background: #f5f0e6; }
+button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible, summary:focus-visible, .doc-nav-btn:focus-visible, .reader-layout-btn:focus-visible {
+  outline: 2px solid var(--archive-focus);
+  outline-offset: 2px;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--archive-control-h);
+  padding: 0.45rem 1rem;
+  border-radius: var(--archive-radius);
+  font-family: inherit;
+  font-size: 0.88rem;
+  line-height: 1.2;
+  cursor: pointer;
+  box-sizing: border-box;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+}
+.btn-primary {
+  background: var(--archive-red);
+  color: var(--archive-cream);
+  border: 1px solid var(--archive-red-dark);
+  font-weight: 600;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+}
+.btn-primary:hover { background: var(--archive-red-dark); color: var(--archive-cream); }
+.btn-secondary {
+  background: var(--archive-paper);
+  color: var(--archive-ink);
+  border: 1px solid var(--archive-sepia);
+}
+.btn-secondary:hover { background: #e8e4dc; }
+.reader-layout-toggle.btn-segmented {
+  display: inline-flex;
+  border: 1px solid var(--archive-sepia);
+  border-radius: var(--archive-radius);
+  overflow: hidden;
+  margin-right: 0.35rem;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+.archive-filter-card {
+  background: var(--archive-paper);
+  border: 1px solid rgba(139, 115, 85, 0.38);
+  border-radius: 6px;
+  padding: 0.85rem 1rem;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.65);
+}
+.archive-filter-card input,
+.archive-filter-card select {
+  min-height: var(--archive-control-h);
+}
+.archive-control-field {
+  min-height: var(--archive-control-h);
+}
 .master-header { background: linear-gradient(180deg, #4a4038 0%, #3d352e 100%); color: #f5f0e6; padding: 1.5rem 2rem; border-bottom: 2px solid #8b7355; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; }
 .master-header-link { color: #e8e4dc; text-decoration: underline; text-underline-offset: 3px; font-size: 0.95rem; margin-left: 1rem; }
 .master-header-link:hover { color: #fff; }
@@ -1948,9 +2013,12 @@ body { font-family: 'Crimson Text', Georgia, serif; line-height: 1.6; color: #4a
 .lang-btn.active { background: rgba(139,0,0,0.3); border-color: #8b0000; }
 .app-container { display: flex; min-height: calc(100vh - 70px); }
 .sidebar { width: 240px; min-width: 240px; background: #2a2a2a; color: #e8e4dc; padding: 1rem 0; flex-shrink: 0; border-right: 1px solid #4a5568; overflow: visible; align-self: stretch; }
-.sidebar-nav-item { display: block; width: 100%; padding: 0.65rem 1.25rem; border: none; background: none; color: #c4bfb4; text-align: left; cursor: pointer; font-size: 1.05rem; line-height: 1.4; font-family: inherit; border-left: 3px solid transparent; }
+.sidebar-nav-item { display: block; width: 100%; padding: 0.62rem 1.25rem; border: none; background: none; color: #c4bfb4; text-align: left; cursor: pointer; font-size: 1rem; line-height: 1.4; font-family: inherit; border-left: 3px solid transparent; margin-bottom: 1px; }
 .sidebar-nav-item:hover { background: rgba(255,255,255,0.06); color: #f5f0e6; }
-.sidebar-nav-item.active { background: rgba(139,0,0,0.2); color: #f5f0e6; border-left-color: #8b0000; }
+.sidebar-nav-item.active { background: rgba(139,0,0,0.2); color: #f5f0e6; border-left-color: #8b0000; box-shadow: inset -2px 0 0 rgba(245, 240, 230, 0.28); }
+.sidebar-nav-item.sidebar-nav-primary { font-size: 1.08rem; font-weight: 600; color: #d8d2c8; }
+.sidebar-nav-item.sidebar-nav-primary:hover { color: #f5f0e6; }
+.sidebar-nav-item.sidebar-nav-primary.active { color: #fffef9; }
 .sidebar-section-title { padding: 0.75rem 1.25rem 0.35rem; font-size: 0.78rem; font-weight: 600; color: #8b7355; text-transform: uppercase; letter-spacing: 0.08em; }
 .sidebar-doc-stat { font-size: 0.75rem; color: #8b7355; margin-left: 0.5rem; font-family: 'JetBrains Mono', monospace; }
 .sidebar-divider { border: none; border-top: 1px solid rgba(139,115,85,0.35); margin: 1rem 1rem 0.75rem; padding: 0; height: 0; background: none; }
@@ -1963,6 +2031,9 @@ body { font-family: 'Crimson Text', Georgia, serif; line-height: 1.6; color: #4a
 .sidebar .sidebar-feedback-section .feedback-textarea { background: #fffdf7; color: #2d3748; border: 1px solid #9a855c; width: 100%; max-width: 100%; min-width: 0; box-sizing: border-box; }
 .sidebar .feedback-form { max-width: none; width: 100%; min-width: 0; }
 .main-content { flex: 1; padding: 2rem; overflow: auto; background: #f5f0e6; }
+@media (min-width: 1100px) {
+  #tab-home .research-lab-sections { max-width: 76rem; margin-left: auto; margin-right: auto; width: 100%; }
+}
 .tabs { display: none; }
 .tab-button { padding: 0.75rem 1.5rem; background: #e8e4dc; border: 1px solid #8b7355; border-radius: 4px; cursor: pointer; font-size: 0.9rem; font-family: inherit; }
 .tab-button:hover { background: #ddd9d0; }
@@ -1987,7 +2058,11 @@ body { font-family: 'Crimson Text', Georgia, serif; line-height: 1.6; color: #4a
 .comparison-table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 4px; overflow: hidden; border: 1px solid #8b7355; box-shadow: 0 1px 3px rgba(0,0,0,0.08); margin-top: 2rem; }
 .comparison-table th { background: #4a5568; color: #f5f0e6; padding: 1rem; text-align: left; font-weight: 600; border-bottom: 1px solid #8b7355; }
 .comparison-table td { padding: 1rem; border-bottom: 1px solid #e8e4dc; vertical-align: top; }
-.comparison-table tr:hover { background: #f5f0e6; }
+.comparison-table tbody td { padding: 0.75rem 0.85rem; line-height: 1.45; }
+.comparison-table tbody tr:nth-child(even) { background: #faf8f4; }
+.comparison-table tbody tr:hover { background: #f5f0e6; }
+.comparison-table tbody tr:has(td.category-mismatch):has(td.framing-mismatch) { background: rgba(139, 0, 0, 0.045); }
+.comparison-table tbody tr:has(td.category-mismatch):has(td.framing-mismatch):hover { background: rgba(139, 0, 0, 0.07); }
 .comparison-run-stack { margin-top: 1rem; }
 .exp-b-prelim-intro { font-size: 0.88rem; color: #4a5568; margin: 0 0 1rem; max-width: 52rem; line-height: 1.5; }
 .exp-b-prelim-empty { color: #6b7280; font-size: 0.92rem; margin: 0; }
@@ -2007,7 +2082,7 @@ body { font-family: 'Crimson Text', Georgia, serif; line-height: 1.6; color: #4a
 .comparison-cell-segment-eng { max-width: 28rem; font-family: "Source Serif 4", "Times New Roman", Times, serif; font-size: 0.9rem; line-height: 1.55; color: #2d3748; }
 .comparison-row-index-num { text-align: center; width: 2.25rem; color: #64748b; font-variant-numeric: tabular-nums; font-weight: 600; }
 .comparison-table-controls { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 0.65rem 0.85rem; align-items: end; margin-bottom: 1rem; }
-.comparison-table-controls input, .comparison-table-controls select { padding: 0.5rem; border: 1px solid #8b7355; border-radius: 4px; font-size: 0.9rem; background: #fff; width: 100%; max-width: 100%; box-sizing: border-box; }
+.comparison-table-controls input, .comparison-table-controls select { padding: 0.5rem 0.65rem; border: 1px solid #8b7355; border-radius: 4px; font-size: 0.9rem; background: #fff; width: 100%; max-width: 100%; box-sizing: border-box; min-height: var(--archive-control-h); }
 .comparison-table-controls .comparison-table-search { grid-column: 1 / -1; min-width: 0; max-width: min(100%, 40rem); width: 100%; }
 .comparison-toolbar-actions { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-top: 0.15rem; }
 .comparison-table tr.table-row-hidden { display: none; }
@@ -2030,10 +2105,9 @@ body { font-family: 'Crimson Text', Georgia, serif; line-height: 1.6; color: #4a
 .label-suggestion-field textarea { min-height: 4rem; resize: vertical; }
 .label-suggestion-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-top: 1rem; padding-top: 0.75rem; border-top: 1px solid rgba(139,115,85,0.3); }
 .label-suggestion-actions button { padding: 0.45rem 0.9rem; border-radius: 4px; font-family: inherit; font-size: 0.9rem; cursor: pointer; border: 1px solid #8b7355; }
-.label-suggestion-save-btn { background: #8b0000; color: #f5f0e6; border-color: #6b0000; font-weight: 600; }
-.label-suggestion-save-btn:hover { background: #6b0000; }
-.label-suggestion-cancel-btn { background: #fff; color: #4a5568; }
-.label-suggestion-cancel-btn:hover { background: #f5f0e6; }
+.label-suggestion-actions .btn-primary { font-weight: 600; }
+.label-suggestion-cancel-btn.btn-secondary { background: #fff; }
+.label-suggestion-cancel-btn.btn-secondary:hover { background: #f5f0e6; }
 .label-suggestion-download-btn { background: transparent; color: #2563eb; border-color: transparent; text-decoration: underline; margin-left: auto; }
 .label-suggestion-download-btn:hover { color: #1d4ed8; }
 .label-suggestion-status { font-size: 0.85rem; color: #15803d; margin-top: 0.5rem; min-height: 1.25rem; }
@@ -2071,9 +2145,9 @@ body { font-family: 'Crimson Text', Georgia, serif; line-height: 1.6; color: #4a
 .document-text-view { margin-bottom: 2rem; scroll-margin-top: 1rem; }
 details[id^="doc-section-text-"] { scroll-margin-top: 1rem; }
 .document-text-controls { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: flex-end; margin-bottom: 0.75rem; }
-.document-text-controls input, .document-text-controls select { padding: 0.5rem; border: 1px solid #8b7355; border-radius: 4px; font-size: 0.9rem; background: #fff; max-width: 100%; box-sizing: border-box; }
-.document-text-controls-row1 { margin-bottom: 0.25rem; }
-.document-text-controls-row1 .document-search { width: 100%; max-width: min(100%, 28rem); min-width: min(100%, 240px); }
+.document-text-controls input, .document-text-controls select { padding: 0.5rem 0.65rem; border: 1px solid #8b7355; border-radius: 4px; font-size: 0.9rem; background: #fff; max-width: 100%; box-sizing: border-box; min-height: var(--archive-control-h); }
+.document-text-controls-row1 { margin-bottom: 0.35rem; }
+.document-text-controls-row1 .document-search { width: 100%; max-width: min(100%, 40rem); min-width: min(100%, 240px); }
 .document-search-cyrillic-anchor,
 .glossary-search-cyrillic-anchor { position: relative; z-index: 12; }
 .glossary-search-cyrillic-anchor { flex: 1 1 520px; min-width: min(100%, 520px); }
@@ -2118,7 +2192,7 @@ details[id^="doc-section-text-"] { scroll-margin-top: 1rem; }
 .document-text-intro-block { font-size: 0.9rem; color: #5a5348; margin-bottom: 1rem; line-height: 1.55; }
 .doc-controls-capabilities { margin: 0.35rem 0 0.5rem 1.25rem; padding: 0; }
 .doc-controls-capabilities li { margin-bottom: 0.35rem; }
-.document-text-filter-head { display: block; font-weight: 700; font-size: 0.8rem; color: #2d3748; margin-bottom: 0.25rem; text-transform: uppercase; letter-spacing: 0.04em; }
+.document-text-filter-head { display: block; font-weight: 600; font-size: 0.72rem; color: #5a5348; margin-bottom: 0.35rem; text-transform: uppercase; letter-spacing: 0.08em; font-family: 'JetBrains Mono', monospace; }
 .document-text-controls .ctl-group, .comparison-table-controls .ctl-group { display: flex; flex-direction: column; align-items: stretch; min-width: 140px; }
 .cyrillic-keyboard { margin: 0.35rem 0 0.65rem; max-width: min(100%, 52rem); }
 .cyrillic-keyboard-frame {
@@ -2234,8 +2308,6 @@ details[id^="doc-section-text-"] { scroll-margin-top: 1rem; }
 .places-srcdoc-store { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 .doc-viz-places-embed-wrap { position: relative; }
 .pdf-view-placeholder { padding: 1.25rem; color: #6b7280; font-size: 0.95rem; line-height: 1.5; }
-.comparison-export-json { padding: 0.45rem 0.85rem; border: 1px solid #8b7355; border-radius: 4px; background: #e8e4dc; cursor: pointer; font-family: inherit; font-size: 0.85rem; color: #2d3748; }
-.comparison-export-json:hover { background: #ddd9d0; }
 .hidden-comparison-json { display: none !important; }
 .colour-legend { margin-top: 1rem; padding: 1.25rem; background: #e8e4dc; border-radius: 6px; font-size: 0.95rem; border: 1px solid rgba(139,115,85,0.4); }
 .colour-legend-section { margin-bottom: 1rem; }
@@ -2619,8 +2691,9 @@ details[id^="doc-section-text-"] { scroll-margin-top: 1rem; }
   color: #e8eefc;
 }
 .document-text-view.layout-stacked .document-text-panels { grid-template-columns: 1fr !important; }
-.reader-layout-toggle { display: inline-flex; border: 1px solid #8b7355; border-radius: 4px; overflow: hidden; margin-right: 0.35rem; }
-.reader-layout-btn { padding: 0.38rem 0.7rem; border: none; background: #fffef9; cursor: pointer; font-family: inherit; font-size: 0.82rem; color: #4a5568; }
+.reader-layout-toggle.btn-segmented,
+.reader-layout-toggle { display: inline-flex; border: 1px solid #8b7355; border-radius: 4px; overflow: hidden; margin-right: 0.35rem; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.06); }
+.reader-layout-btn { padding: 0 0.85rem; min-height: var(--archive-control-h); border: none; background: #fffef9; cursor: pointer; font-family: inherit; font-size: 0.88rem; color: #4a5568; }
 .reader-layout-btn.active { background: #8b0000; color: #f5f0e6; }
 .reader-layout-btn:hover:not(.active) { background: #e8e4dc; }
 .doc-tab-quick-nav { display: flex; flex-wrap: wrap; gap: 0.35rem 1rem; align-items: center; margin: 0 0 1rem 0; font-size: 0.88rem; color: #4a5568; }
@@ -2628,8 +2701,8 @@ details[id^="doc-section-text-"] { scroll-margin-top: 1rem; }
 .doc-tab-quick-nav a { color: #8b0000; font-weight: 600; text-decoration: none; border-bottom: 1px dotted rgba(139,0,0,0.45); }
 .doc-tab-quick-nav a:hover { text-decoration: underline; }
 .doc-tab-quick-nav .doc-quick-nav-sep { color: #a8a29e; user-select: none; }
-.viz-open-new-tab-btn { margin-left: 0.75rem; padding: 0.4rem 0.75rem; border: 1px solid #8b7355; border-radius: 4px; background: #e8e4dc; cursor: pointer; font-family: inherit; font-size: 0.85rem; color: #2d3748; }
-.viz-open-new-tab-btn:hover { background: #ddd9d0; }
+.viz-open-new-tab-btn { margin-left: 0.75rem; }
+.viz-open-new-tab-btn.btn-secondary:hover { background: #ddd9d0; }
 body.standalone-viz-page { min-height: 100vh; }
 .standalone-viz-wrap { width: 100%; max-width: 1400px; margin: 0 auto; padding: 0 1.5rem 2rem; box-sizing: border-box; }
 body.standalone-viz-page #viz-open-new-tab { display: none !important; }
@@ -2681,8 +2754,9 @@ body.standalone-viz-page #viz-open-new-tab { display: none !important; }
 .document-text-content.tl-readable .doc-entry.tl-note.tl-note-struck { text-decoration: line-through; text-decoration-color: rgba(74, 85, 104, 0.55); opacity: 0.48; }
 .document-text-content.tl-readable .doc-entry.tl-h { font-weight: 700; letter-spacing: 0.03em; }
 .document-text-content.tl-readable .doc-entry.tl-h2 { font-style: italic; letter-spacing: 0.02em; }
-.document-clear-filters { padding: 0.38rem 0.8rem; border: 1px solid #8b7355; border-radius: 4px; background: #fffef9; color: #4a5568; font-family: inherit; font-size: 0.82rem; cursor: pointer; line-height: 1.2; }
-.document-clear-filters:hover { background: #e8e4dc; }
+.document-clear-filters.btn-secondary:hover { background: #e8e4dc; }
+.comparison-table-clear.btn-secondary:hover { background: #e8e4dc; }
+.comparison-export-json.btn-secondary:hover { background: #ddd9d0; }
 .document-text-content .doc-entry.doc-gap { margin-right: 0; }
 .document-text-content.filter-active .doc-entry.dimmed { color: #999 !important; opacity: 0.4 !important; }
 .document-text-content:not(.filter-active) .doc-entry.dimmed { color: inherit !important; opacity: 1 !important; }
@@ -2922,7 +2996,9 @@ body.standalone-viz-page .viz-how-to-read[open] > summary::after {
   }
 }
 /* Sticky document text controls */
-.document-text-controls-sticky { position: sticky; top: 0; z-index: 10; background: #f5f0e6; padding: 0.75rem 0; margin-bottom: 0.5rem; border-bottom: 1px solid rgba(139,115,85,0.3); }
+.document-text-controls-sticky { position: sticky; top: 0; z-index: 10; background: #f5f0e6; padding: 0.85rem 0 0.65rem; margin-bottom: 0.65rem; border-bottom: 1px solid rgba(139,115,85,0.35); box-shadow: 0 4px 12px rgba(62, 52, 42, 0.06); }
+.document-text-controls-filters.archive-filter-card { margin-bottom: 0.5rem; }
+.comparison-table-controls .archive-filter-card { margin-bottom: 0.35rem; }
 /* Segment spans in illuminator (no click popover) */
 .term-definition-popover { position: fixed; z-index: 1000; max-width: 420px; background: #fffef9; border: 1px solid #8b7355; border-radius: 4px; box-shadow: 0 4px 12px rgba(0,0,0,0.15); padding: 1rem 1.25rem; font-size: 0.9rem; line-height: 1.5; color: #4a5568; }
 .term-definition-popover .term-def-title { font-weight: 600; color: #2d3748; margin-bottom: 0.5rem; font-size: 0.85rem; }
@@ -2931,7 +3007,7 @@ body.standalone-viz-page .viz-how-to-read[open] > summary::after {
 .term-definition-popover .term-def-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: #8b7355; margin-bottom: 0.25rem; }
 .term-definition-popover .term-def-fallback { font-style: italic; color: #8b7355; }
 /* Homepage */
-.homepage-content { background: #fffef9; padding: 2rem; border-radius: 4px; border: 1px solid #8b7355; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+.homepage-content { background: #fffef9; padding: 2rem 2rem 3rem; border-radius: 4px; border: 1px solid #8b7355; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
 .homepage-section { margin-bottom: 2.5rem; }
 .homepage-section:last-child { margin-bottom: 0; }
 .homepage-section h3 { color: #4a5568; margin-bottom: 1rem; font-size: 1.25rem; border-bottom: 1px solid rgba(139,115,85,0.3); padding-bottom: 0.5rem; }
@@ -2999,10 +3075,10 @@ body.standalone-viz-page .viz-how-to-read[open] > summary::after {
 #tab-intro .homepage-section p, #tab-intro .homepage-section ul, #tab-intro .homepage-section ol, #tab-intro .homepage-section h3, #tab-intro .homepage-section h4, #tab-intro .intro-cite-entry { max-width: 48rem; }
 #tab-intro .homepage-section p:last-child { margin-bottom: 0; }
 .intro-dual-cta { display: flex; flex-wrap: wrap; gap: 1rem; align-items: stretch; margin: 1rem 0 0.5rem; }
-.intro-cta-btn { display: inline-block; padding: 0.75rem 1.35rem; background: #8b0000; color: #f5f0e6; text-decoration: none; font-weight: 600; border-radius: 4px; border: 1px solid #6b0000; cursor: pointer; font-family: inherit; font-size: 1rem; text-align: center; flex: 1 1 12rem; max-width: 22rem; }
-.intro-cta-btn:hover { background: #6b0000; color: #f5f0e6; }
-.intro-cta-btn.secondary { background: transparent; color: #8b0000; }
-.intro-cta-btn.secondary:hover { background: rgba(139,0,0,0.08); }
+.intro-cta-btn.btn { display: inline-flex; flex: 1 1 12rem; max-width: 22rem; font-size: 1rem; padding: 0.75rem 1.35rem; text-align: center; text-decoration: none; }
+.intro-cta-btn.btn-primary:hover { color: var(--archive-cream); }
+.intro-cta-btn.btn.outline-secondary { background: transparent; color: #8b0000; border: 1px solid #8b0000; box-shadow: none; }
+.intro-cta-btn.btn.outline-secondary:hover { background: rgba(139,0,0,0.08); color: #8b0000; }
 .intro-cta-note { font-size: 0.82rem; color: #6b7280; margin-top: 0.75rem; font-family: 'JetBrains Mono', monospace; line-height: 1.5; }
 .intro-tools-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 1rem 1.15rem; margin-top: 1rem; }
 .intro-tool-card { background: #fff; border: 1px solid rgba(139,115,85,0.35); border-radius: 6px; padding: 1rem 1.1rem; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }
@@ -3035,8 +3111,16 @@ body.standalone-viz-page .viz-how-to-read[open] > summary::after {
   .intro-segmentation-split { grid-template-columns: 1fr; }
   .intro-seg-connector { min-height: auto; padding: 0.25rem 0; }
 }
-.research-lab-sections > .collapsible-section { margin-bottom: 0.75rem; }
+.research-lab-sections > .collapsible-section,
+.research-lab-sections > .colour-legend-details,
+.research-lab-sections > details.taxonomy-ref-details { margin-bottom: 1.35rem; }
 .research-lab-sections > .collapsible-section:last-child { margin-bottom: 0; }
+.research-lab-sections > details:not(:last-child) { margin-bottom: 1.35rem; }
+.tab-content[id^="tab-"]:not(#tab-home):not(#tab-intro) .header.doc-page-header { margin-bottom: 1.35rem; }
+.tab-content[id^="tab-"]:not(#tab-home):not(#tab-intro) .collapsible-section { margin-bottom: 1.15rem; }
+@media (min-width: 900px) {
+  .collapsible-section .collapsible-body { padding: 1.35rem 1.5rem; }
+}
 .lab-glossary-root { margin-top: 0; padding-top: 0; border-top: none; scroll-margin-top: 1rem; }
 .lab-glossary-root .header { margin-bottom: 1.25rem; }
 .lab-glossary-collapsible-body > p:first-child { margin-top: 0; }
@@ -4987,7 +5071,7 @@ def _dev_label_export_tab() -> str:
 <div class="homepage-content">
   <section class="homepage-section">
     <p style="color:#5a5348;line-height:1.55;margin-bottom:1rem;" data-i18n="dev_label_export_intro">Label suggestions you save from comparison rows are kept in this browser. Use the button below to download them as a JSON file.</p>
-    <button type="button" class="comparison-export-json" id="dev-label-suggestion-download-btn" data-i18n="label_suggestion_download">Download all suggestions (JSON)</button>
+    <button type="button" class="comparison-export-json btn btn-secondary" id="dev-label-suggestion-download-btn" data-i18n="label_suggestion_download">Download all suggestions (JSON)</button>
   </section>
 </div>
 </div>"""
@@ -5156,8 +5240,8 @@ def _intro_tab() -> str:
   </section>
   <section class="homepage-section">
     <div class="intro-dual-cta">
-      <button type="button" class="intro-cta-btn" data-i18n="intro_go_lab_btn" onclick="showTab('tab-home'); if (typeof history !== 'undefined' && history.replaceState) history.replaceState(null, '', '#tab-home');">Open Research Lab</button>
-      <button type="button" class="intro-cta-btn secondary" data-i18n="intro_go_docs_btn" onclick="openFirstDocumentTab();">Individual Documents</button>
+      <button type="button" class="intro-cta-btn btn btn-primary" data-i18n="intro_go_lab_btn" onclick="showTab('tab-home'); if (typeof history !== 'undefined' && history.replaceState) history.replaceState(null, '', '#tab-home');">Open Research Lab</button>
+      <button type="button" class="intro-cta-btn btn outline-secondary" data-i18n="intro_go_docs_btn" onclick="openFirstDocumentTab();">Individual Documents</button>
     </div>
   </section>
   <section class="homepage-section">
@@ -5204,8 +5288,8 @@ def _label_suggestion_modal_html() -> str:
     </div>
     <div id="label-suggestion-status" class="label-suggestion-status" role="status"></div>
     <div class="label-suggestion-actions">
-      <button type="button" class="label-suggestion-save-btn" id="label-suggestion-save-btn" data-i18n="label_suggestion_save">Save suggestion</button>
-      <button type="button" class="label-suggestion-cancel-btn" id="label-suggestion-cancel-btn" data-i18n="label_suggestion_cancel">Cancel</button>
+      <button type="button" class="label-suggestion-save-btn btn btn-primary" id="label-suggestion-save-btn" data-i18n="label_suggestion_save">Save suggestion</button>
+      <button type="button" class="label-suggestion-cancel-btn btn btn-secondary" id="label-suggestion-cancel-btn" data-i18n="label_suggestion_cancel">Cancel</button>
     </div>
   </div>
 </div>
@@ -5466,8 +5550,8 @@ def _sidebar(documents: List[Dict[str, Any]], feedback_html: str = "") -> str:
     """Sidebar navigation: Introduction, Research Lab, documents; Feedback at bottom."""
     items = []
     items.append('<div class="sidebar-section-title" data-i18n="navigation">Navigation</div>')
-    items.append('<button class="sidebar-nav-item active" onclick="showTab(\'tab-intro\')" data-i18n="intro_landing_link">Introduction</button>')
-    items.append('<button class="sidebar-nav-item" onclick="showTab(\'tab-home\')" data-i18n="home">Research Lab</button>')
+    items.append('<button class="sidebar-nav-item sidebar-nav-primary active" onclick="showTab(\'tab-intro\')" data-i18n="intro_landing_link">Introduction</button>')
+    items.append('<button class="sidebar-nav-item sidebar-nav-primary" onclick="showTab(\'tab-home\')" data-i18n="home">Research Lab</button>')
     items.append('<div class="sidebar-section-title" data-i18n="documents">Reading Room</div>')
     for doc in documents:
         doc_id = doc.get("document_id", "")
@@ -5840,7 +5924,7 @@ def _doc_tab(
   <div class="collapsible-body">
     <div class="comparison-table-controls" data-tab="{doc_id}">
       <input type="text" id="table-search-{doc_id}" class="comparison-table-search" placeholder="Search in table..." data-tab="{doc_id}" data-i18n="table_search_placeholder"/>
-      <div class="comparison-table-controls-filters">
+      <div class="comparison-table-controls-filters archive-filter-card">
         <div class="ctl-group">
           <span class="document-text-filter-head" data-i18n="specific_detail_filter_head">Specific Details</span>
           <select id="table-cat-{doc_id}" class="comparison-table-cat" data-tab="{doc_id}"><option value="" data-i18n="table_all_categories">All specific details</option>{cat_opts}</select>
@@ -5850,8 +5934,8 @@ def _doc_tab(
           <select id="table-fram-{doc_id}" class="comparison-table-fram" data-tab="{doc_id}"><option value="" data-i18n="table_all_framings">All ideological layers</option>{fram_opts}</select>
         </div>
         <div class="comparison-toolbar-actions">
-          <button type="button" class="comparison-export-json" data-doc-id="{html_module.escape(doc_id)}" data-i18n="export_comparison_json" data-i18n-title="export_comparison_json_title" title="Download aligned comparison rows for this document as JSON">Export table as JSON</button>
-          <button type="button" class="comparison-table-clear" data-tab="{doc_id}" data-i18n="clear_filters">Clear filters</button>
+          <button type="button" class="comparison-export-json btn btn-secondary" data-doc-id="{html_module.escape(doc_id)}" data-i18n="export_comparison_json" data-i18n-title="export_comparison_json_title" title="Download aligned comparison rows for this document as JSON">Export table as JSON</button>
+          <button type="button" class="comparison-table-clear btn btn-secondary" data-tab="{doc_id}" data-i18n="clear_filters">Clear filters</button>
         </div>
       </div>
     </div>
@@ -5988,7 +6072,7 @@ def _document_text_view(
         <input type="text" id="doc-search-{esc_id}" class="document-search" placeholder="Search in text (English or Original Language)..." data-tab="{esc_id}" data-i18n="search_placeholder" autocomplete="off"/>
       </div>
     </div>
-    <div class="document-text-controls document-text-controls-filters">
+    <div class="document-text-controls document-text-controls-filters archive-filter-card">
       <div class="ctl-group">
         <span class="document-text-filter-head" data-i18n="specific_detail_filter_head">Specific Details</span>
         <select id="doc-cat-{esc_id}" class="document-category-filter" data-tab="{esc_id}"><option value="" data-i18n="none">None</option></select>
@@ -6003,11 +6087,11 @@ def _document_text_view(
       </div>
     </div>
     <div class="document-text-controls-actions">
-      <div class="reader-layout-toggle" data-tab="{esc_id}">
+      <div class="reader-layout-toggle btn-segmented" data-tab="{esc_id}">
         <button type="button" class="reader-layout-btn active" data-layout="split" data-tab="{esc_id}" data-i18n="reader_layout_split">Side-by-side</button>
         <button type="button" class="reader-layout-btn" data-layout="stacked" data-tab="{esc_id}" data-i18n="reader_layout_stacked">Stacked</button>
       </div>
-      <button type="button" class="document-clear-filters" data-tab="{esc_id}" data-i18n="clear_filters">Clear filters</button>
+      <button type="button" class="document-clear-filters btn btn-secondary" data-tab="{esc_id}" data-i18n="clear_filters">Clear filters</button>
       <label class="illuminator-vignette-opt" data-i18n-title="illuminator_vignette_hint" title="Briefly dims panel edges when you open a passage from the comparison table (preference saved in this browser).">
         <input type="checkbox" class="illuminator-vignette-toggle" data-tab="{esc_id}" id="illuminator-vignette-{esc_id}" />
         <span data-i18n="illuminator_vignette_label">Warm edge vignette when jumping from the table</span>
@@ -10066,8 +10150,9 @@ document.addEventListener('DOMContentLoaded', function() {
       if (tid && typeof onSectionClickToView === 'function') onSectionClickToView(tid, isNaN(ri) ? -1 : ri, sectBtn);
       return;
     }
-    if (e.target.classList.contains('document-clear-filters')) {
-      var tid = e.target.getAttribute('data-tab');
+    var clearDocBtn = e.target.closest && e.target.closest('.document-clear-filters[data-tab]');
+    if (clearDocBtn) {
+      var tid = clearDocBtn.getAttribute('data-tab');
       if (!tid) return;
       var searchEl = document.getElementById('doc-search-' + tid);
       var catEl = document.getElementById('doc-cat-' + tid);
@@ -10078,8 +10163,9 @@ document.addEventListener('DOMContentLoaded', function() {
       applyDocumentSearchAndFilter(tid);
       return;
     }
-    if (e.target.classList.contains('comparison-table-clear')) {
-      var tid = e.target.getAttribute('data-tab');
+    var clearTableBtn = e.target.closest && e.target.closest('.comparison-table-clear[data-tab]');
+    if (clearTableBtn) {
+      var tid = clearTableBtn.getAttribute('data-tab');
       if (!tid) return;
       var searchEl = document.getElementById('table-search-' + tid);
       var catEl = document.getElementById('table-cat-' + tid);
