@@ -334,22 +334,26 @@ def run(config: Dict[str, Any], root: Optional[Path] = None) -> List[Dict[str, A
                         else:
                             entry["raw_text_en"] = ""
                     else:
+                        # Prefer committed dev/english_translations over legacy data/input/*.txt
+                        # (local input snapshots are often stale and shadow corrected translations).
+                        source_en_root = root / data.get(
+                            "source_dir_en", "dev/english_translations"
+                        )
+                        derived_paths = [
+                            source_en_root / fn
+                            for fn in _english_filenames_derived_from_rus(
+                                item.get("rus_filename") or ""
+                            )
+                        ]
                         entry["raw_text_en"] = _read_first_existing_text(
-                            _english_fulltext_candidates(en_dir, doc_id, display_name),
-                            encoding,
+                            derived_paths, encoding
                         )
                         if not (entry["raw_text_en"] or "").strip():
-                            source_en_root = root / data.get(
-                                "source_dir_en", "dev/english_translations"
-                            )
-                            derived_paths = [
-                                source_en_root / fn
-                                for fn in _english_filenames_derived_from_rus(
-                                    item.get("rus_filename") or ""
-                                )
-                            ]
                             entry["raw_text_en"] = _read_first_existing_text(
-                                derived_paths, encoding
+                                _english_fulltext_candidates(
+                                    en_dir, doc_id, display_name
+                                ),
+                                encoding,
                             )
                     prp = item.get("pdf_relative_path")
                     if isinstance(prp, str) and prp.strip():
