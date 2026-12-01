@@ -390,8 +390,8 @@ _UI_TRANSLATIONS = {
         "uk": "Larysa Bilous, Research Associate and Project Coordinator. CIUS, University of Alberta, Edmonton.",
     },
     "intro_team_sean": {
-        "en": "Sean Lis, Research Assistant. CIUS, University of Alberta. Digital humanities: platform, tagging pipeline and visualizations",
-        "uk": "Sean Lis, Research Assistant. CIUS, University of Alberta. Digital humanities: platform, tagging pipeline and visualizations",
+        "en": "Sean Lis, Graduate Research Assistant. CIUS, University of Alberta, Edmonton.",
+        "uk": "Sean Lis, Graduate Research Assistant. CIUS, University of Alberta, Edmonton.",
     },
     "intro_cite_heading": {"en": "Citing this project", "uk": "Citing this project"},
     "intro_cite_p1": {
@@ -5235,7 +5235,7 @@ def _intro_tab() -> str:
       <li data-i18n="intro_team_natalia">Natalia Khanenko-Friesen, Principal Investigator. Canadian Institute of Ukrainian Studies (CIUS), University of Alberta, Edmonton.</li>
       <li data-i18n="intro_team_andriy">Andriy Kohut, Director. Sectoral State Archive of the Security Service of Ukraine (HDA SBU), Kyiv.</li>
       <li data-i18n="intro_team_larysa">Larysa Bilous, Research Associate and Project Coordinator. CIUS, University of Alberta, Edmonton.</li>
-      <li data-i18n="intro_team_sean">Sean Lis, Research Assistant. CIUS, University of Alberta. Digital humanities: platform, tagging pipeline and visualizations</li>
+      <li data-i18n="intro_team_sean">Sean Lis, Graduate Research Assistant. CIUS, University of Alberta, Edmonton.</li>
     </ul>
   </section>
   <section class="homepage-section">
