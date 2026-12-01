@@ -1445,6 +1445,13 @@ def _tl_render_gap(text: str, a: int, b: int, layout: Optional[Dict[str, Any]]) 
         if s >= e:
             return
         cls = "doc-entry doc-gap" + extra
+        if " tl-note" in extra:
+            frag = text[s:e].casefold()
+            if any(
+                mark in frag
+                for mark in ("crossed out", "stricken", "закреслен", "закрещен", "crossed-out")
+            ):
+                cls += " tl-note-struck"
         h = _tl_heading_class(layout, s)
         if h:
             cls += f" tl-{h}"
@@ -1842,7 +1849,7 @@ def _head(*, body_attrs: str = "", build_meta: str = "") -> str:
 """
         + meta_extra
         + """<title>KGB and the Ukrainian Diaspora</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=Fraunces:wght@600;700&family=JetBrains+Mono:wght@400;500&family=Stardos+Stencil:wght@400;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400&family=Fraunces:wght@600;700&family=JetBrains+Mono:wght@400;500&family=PT+Serif:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Stardos+Stencil:wght@400;700&display=swap" rel="stylesheet"/>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/wordcloud2.js/1.0.2/wordcloud2.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 <style>
@@ -1992,8 +1999,8 @@ body { font-family: 'Crimson Text', Georgia, serif; line-height: 1.6; color: #4a
 .comparison-table-experiment-b { border-color: #7a6555; box-shadow: 0 2px 6px rgba(60, 48, 36, 0.12); }
 .comparison-table-experiment-b th { background: #6b5344; color: #faf6ef; border-bottom-color: #5c4d3d; }
 .comparison-table-experiment-b td { font-size: 0.92rem; }
-.comparison-cell-segment-rus { font-family: Consolas, "Courier New", monospace; font-size: 0.82rem; white-space: pre-wrap; word-break: break-word; }
-.comparison-cell-segment-eng { max-width: 28rem; }
+.comparison-cell-segment-rus { font-family: "PT Serif", "Times New Roman", Times, serif; font-size: 0.9rem; line-height: 1.55; white-space: pre-wrap; word-break: break-word; color: #2d3748; }
+.comparison-cell-segment-eng { max-width: 28rem; font-family: "Source Serif 4", "Times New Roman", Times, serif; font-size: 0.9rem; line-height: 1.55; color: #2d3748; }
 .comparison-row-index-num { text-align: center; width: 2.25rem; color: #64748b; font-variant-numeric: tabular-nums; font-weight: 600; }
 .comparison-table-controls { display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 0.65rem 0.85rem; align-items: end; margin-bottom: 1rem; }
 .comparison-table-controls input, .comparison-table-controls select { padding: 0.5rem; border: 1px solid #8b7355; border-radius: 4px; font-size: 0.9rem; background: #fff; width: 100%; max-width: 100%; box-sizing: border-box; }
@@ -2626,9 +2633,37 @@ body.standalone-viz-page #viz-open-new-tab { display: none !important; }
 .document-text-panel-label { font-weight: 700; font-size: 0.78rem; color: #4a5568; margin-bottom: 0.6rem; padding-bottom: 0.35rem; border-bottom: 1px solid #8b7355; text-transform: uppercase; letter-spacing: 0.06em; }
 .document-text-content { line-height: 1.8; padding: 1rem; background: #fffef9; border-radius: 4px; border: 1px solid #8b7355; min-height: 80px; max-height: min(70vh, 720px); overflow: auto; white-space: pre-wrap; box-shadow: inset 0 1px 2px rgba(0,0,0,0.03); }
 .document-text-content .doc-entry { margin-right: 0; padding: 0 1px; border-radius: 2px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+/* Illuminator transcript panes: period-documentary typography (UI chrome stays Crimson Text). */
+.document-text-panel--eng .document-text-content,
+.document-text-content--eng {
+  font-family: "Source Serif 4", "Times New Roman", Times, serif;
+  font-optical-sizing: auto;
+  font-feature-settings: "kern" 1, "liga" 1;
+}
+.document-text-panel--rus .document-text-content,
+.document-text-content--rus {
+  font-family: "PT Serif", "Times New Roman", Times, serif;
+  font-feature-settings: "kern" 1, "liga" 1;
+}
+.document-text-panel--eng .document-text-content,
+.document-text-panel--rus .document-text-content {
+  background:
+    linear-gradient(165deg, rgba(255, 254, 249, 0.98) 0%, rgba(252, 248, 238, 0.99) 48%, rgba(248, 242, 230, 1) 100%);
+  border-color: #9a8268;
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.65),
+    inset 0 2px 8px rgba(62, 52, 42, 0.06),
+    0 1px 2px rgba(62, 52, 42, 0.08);
+}
 /* Readable illuminator: display-only layout marks from _tl_render_gap (text content unchanged). */
-.document-text-content.tl-readable { white-space: normal; font-size: 1.0625rem; line-height: 1.7; padding: 1.25rem clamp(0.9rem, 3vw, 1.5rem) 1.5rem; overflow-wrap: break-word; color: #2d3748; }
+.document-text-content.tl-readable { white-space: normal; font-size: 1.02rem; line-height: 1.72; padding: 1.25rem clamp(0.9rem, 3vw, 1.5rem) 1.5rem; overflow-wrap: break-word; color: #2a3340; }
 .document-text-view.layout-stacked .document-text-content.tl-readable { padding-left: max(1.5rem, calc((100% - 46rem) / 2)); padding-right: max(1.5rem, calc((100% - 46rem) / 2)); }
+.document-text-panel--eng .document-text-content.tl-readable,
+.document-text-panel--rus .document-text-content.tl-readable {
+  max-width: 42rem;
+  margin-left: auto;
+  margin-right: auto;
+}
 .document-text-content.tl-readable .tl-br { display: block; margin: 0; padding: 0; }
 .document-text-content.tl-readable .tl-br-line { height: 0.45em; }
 .document-text-content.tl-readable .tl-br-hline { height: 0.05em; }
@@ -2637,9 +2672,10 @@ body.standalone-viz-page #viz-open-new-tab { display: none !important; }
 .document-text-content.tl-readable .tl-br-head { height: 1.6em; }
 .document-text-content.tl-readable .tl-br-after-head { height: 0.35em; }
 .document-text-content.tl-readable .tl-hy { display: none; }
-.document-text-content.tl-readable .doc-entry.tl-note { font-size: 0.82em; font-style: italic; opacity: 0.55; letter-spacing: 0.01em; }
-.document-text-content.tl-readable .doc-entry.tl-h { font-weight: 700; letter-spacing: 0.01em; }
-.document-text-content.tl-readable .doc-entry.tl-h2 { font-style: italic; }
+.document-text-content.tl-readable .doc-entry.tl-note { font-size: 0.84em; font-style: italic; opacity: 0.62; letter-spacing: 0.01em; color: #4a5568; }
+.document-text-content.tl-readable .doc-entry.tl-note.tl-note-struck { text-decoration: line-through; text-decoration-color: rgba(74, 85, 104, 0.55); opacity: 0.48; }
+.document-text-content.tl-readable .doc-entry.tl-h { font-weight: 700; letter-spacing: 0.03em; }
+.document-text-content.tl-readable .doc-entry.tl-h2 { font-style: italic; letter-spacing: 0.02em; }
 .document-clear-filters { padding: 0.38rem 0.8rem; border: 1px solid #8b7355; border-radius: 4px; background: #fffef9; color: #4a5568; font-family: inherit; font-size: 0.82rem; cursor: pointer; line-height: 1.2; }
 .document-clear-filters:hover { background: #e8e4dc; }
 .document-text-content .doc-entry.doc-gap { margin-right: 0; }
@@ -5974,13 +6010,13 @@ def _document_text_view(
   </div>
 {legend}
   <div class="document-text-panels">
-    <div class="document-text-panel">
+    <div class="document-text-panel document-text-panel--eng">
       <div class="document-text-panel-label" data-i18n="illuminator_panel_english">English Translation</div>
-      <div class="document-text-content tl-readable" id="doc-text-eng-{esc_id}">{full_text_eng_html}</div>
+      <div class="document-text-content document-text-content--eng tl-readable" id="doc-text-eng-{esc_id}">{full_text_eng_html}</div>
     </div>
-    <div class="document-text-panel">
+    <div class="document-text-panel document-text-panel--rus">
       <div class="document-text-panel-label" data-i18n="illuminator_panel_original">Original</div>
-      <div class="document-text-content tl-readable" id="doc-text-rus-{esc_id}">{full_text_rus_html}</div>
+      <div class="document-text-content document-text-content--rus tl-readable" id="doc-text-rus-{esc_id}">{full_text_rus_html}</div>
     </div>
   </div>
 </div>"""
