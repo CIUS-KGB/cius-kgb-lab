@@ -324,7 +324,7 @@ _DEFAULT_PALETTE = [
 ]
 _DEFAULT_VIZ_EXPERIMENT_LABELS = ("Human Segmented", "AI Segmented")
 
-_DOCUMENT_TEXT_LEGEND_NOTE_EN = """<div class="legend-narrative-prose"><p><strong>Specific detail</strong> (background wash) and <strong>Ideological layer</strong> (text colour) use the swatches above; leave both on <strong>None</strong> for neutral body text.</p></div>"""
+_DOCUMENT_TEXT_LEGEND_NOTE_EN = """<div class="legend-narrative-prose"><p><strong>Specific Details</strong> (background wash) and <strong>Ideological Layers</strong> (text colour) use the swatches above; leave both on <strong>None</strong> for neutral body text.</p></div>"""
 
 _DOCUMENT_TEXT_LEGEND_NOTE_UK = """<div class="legend-narrative-prose"><p><strong>Конкретна деталь</strong> (фон) та <strong>ідеологічний шар</strong> (колір тексту) беруть кольори зі смужок вище; для нейтрального тексту лишіть обидва на <strong>«Немає»</strong>.</p></div>"""
 
@@ -417,7 +417,7 @@ _UI_TRANSLATIONS = {
         "uk": "Quotation for research and teaching is welcome with attribution. For reuse of larger portions, or to tell us how you have used the material, please write to us through the feedback form.",
     },
     "intro_open_lab_heading": {"en": "Open the Research Lab", "uk": "Відкрити дослідницьку лабораторію"},
-    "intro_go_lab_btn": {"en": "All Documents", "uk": "Усі документи"},
+    "intro_go_lab_btn": {"en": "Open Research Lab", "uk": "Відкрити дослідницьку лабораторію"},
     "intro_go_docs_btn": {"en": "Individual Documents", "uk": "Окремі документи"},
     "intro_jump_glossary_btn": {"en": "Jump to glossary", "uk": "Перейти до глосарію"},
     "intro_open_lab_note": {"en": "Switch to the Research Lab tab for charts, maps, and the glossary at the bottom of that page.", "uk": "Перейдіть на вкладку лабораторії для діаграм, карти та глосарія внизу сторінки."},
@@ -493,8 +493,8 @@ _UI_TRANSLATIONS = {
     "reader_layout_stacked": {"en": "Stacked", "uk": "Стовпчиком"},
     "viz_open_new_tab": {"en": "Open this chart in new tab", "uk": "Відкрити цю діаграму в новій вкладці"},
     "comparison_table": {
-        "en": "Human vs AI Comparison Table",
-        "uk": "Таблиця порівняння: людина проти ШІ",
+        "en": "Human-led vs AI-led Analysis — Comparison Table",
+        "uk": "Аналіз за людиною проти ШІ — таблиця порівняння",
     },
     "comparison_b_header_detail": {"en": "Model · specific detail", "uk": "Модель · конкретна деталь"},
     "comparison_b_header_framing": {"en": "Model · ideological layer", "uk": "Модель · ідеологічний шар"},
@@ -542,11 +542,11 @@ _UI_TRANSLATIONS = {
     "section": {"en": "Section", "uk": "Розділ"},
     "entry_eng": {"en": "Entry (ENG)", "uk": "Запис (АНГЛ)"},
     "entry_rus": {"en": "Entry (Original)", "uk": "Запис (оригінал)"},
-    "content_category": {"en": "Specific detail", "uk": "Конкретна деталь"},
-    "framing": {"en": "Ideological layer", "uk": "Ідеологічний шар"},
+    "content_category": {"en": "Specific Details", "uk": "Конкретні деталі"},
+    "framing": {"en": "Ideological Layers", "uk": "Ідеологічні шари"},
     "context": {"en": "Context", "uk": "Контекст"},
-    "content_category_highlight": {"en": "Specific detail (highlight)", "uk": "Конкретна деталь (виділення)"},
-    "framing_text_colour": {"en": "Ideological layer (text colour)", "uk": "Ідеологічний шар (колір тексту)"},
+    "content_category_highlight": {"en": "Specific Details (background wash)", "uk": "Конкретні деталі (фон)"},
+    "framing_text_colour": {"en": "Ideological Layers (text colour)", "uk": "Ідеологічні шари (колір тексту)"},
     "colour_by_note": {"en": "Tint passages using AI labels, human expert labels, or both (matching labels only). Specific-detail and ideological-layer colours apply only when those filters are not None.", "uk": "Тонування уривків за мітками ШІ, людськими мітками експерта або обома (лише збіг). Кольори конкретних деталей і ідеологічних шарів застосовуються лише коли відповідний фільтр не «Немає»."},
     "document_text_legend_note": {"en": _DOCUMENT_TEXT_LEGEND_NOTE_EN, "uk": _DOCUMENT_TEXT_LEGEND_NOTE_UK},
     "search_placeholder": {"en": "Search in text (English or Original Language)...", "uk": "Пошук у тексті (англійською або мовою оригіналу)..."},
@@ -563,6 +563,10 @@ _UI_TRANSLATIONS = {
     "table_all_categories": {"en": "All specific details", "uk": "Усі конкретні деталі"},
     "table_all_framings": {"en": "All ideological layers", "uk": "Усі ідеологічні шари"},
     "export_comparison_json": {"en": "Export table as JSON", "uk": "Експорт таблиці в JSON"},
+    "export_comparison_json_title": {
+        "en": "Download aligned comparison rows for this document as JSON (active experiment run)",
+        "uk": "Завантажити вирівняні рядки порівняння для цього документа у JSON (активний експеримент)",
+    },
     "legend_toggle_summary": {"en": "Colour legend & notes", "uk": "Легенда кольорів та примітки"},
     "specific_detail_filter_head": {"en": "Specific Details", "uk": "Конкретні деталі"},
     "ideological_layer_filter_head": {"en": "Ideological Layers", "uk": "Ідеологічні шари"},
@@ -652,7 +656,7 @@ _UI_TRANSLATIONS = {
     "definition_ru": {"en": "Definition (RU)", "uk": "Визначення (РУС)"},
     "synonyms_en": {"en": "Synonyms (EN)", "uk": "Синоніми (АНГЛ)"},
     "synonyms_ru": {"en": "Synonyms (RU)", "uk": "Синоніми (РУС)"},
-    "category": {"en": "Specific detail", "uk": "Конкретна деталь"},
+    "category": {"en": "Specific Details", "uk": "Конкретні деталі"},
     "no_definition": {"en": "No definition available", "uk": "Визначення недоступне"},
     "all": {"en": "All", "uk": "Усі"},
     "taxonomy_reference": {"en": "Terms Explained", "uk": "Терміни пояснені"},
@@ -2218,7 +2222,8 @@ details[id^="doc-section-text-"] { scroll-margin-top: 1rem; }
 }
 .cyr-key-backsp { min-width: 3.35rem; font-size: 0.65rem; }
 .colour-legend-details { margin-top: 0.5rem; margin-bottom: 0.75rem; border: 1px solid rgba(139,115,85,0.35); border-radius: 4px; background: #f8f6f2; }
-.colour-legend-details > summary { cursor: pointer; padding: 0.6rem 1rem; font-weight: 600; color: #4a5568; list-style: none; }
+.colour-legend-details > summary { cursor: pointer; padding: 0.6rem 1rem; font-weight: 600; color: #4a5568; list-style: none; position: sticky; top: 0; z-index: 11; background: #f8f6f2; box-shadow: 0 1px 0 rgba(139,115,85,0.18); }
+.taxonomy-ref-details > summary { position: sticky; top: 0; z-index: 9; background: #f5f0e6; box-shadow: 0 1px 0 rgba(139,115,85,0.2); }
 .colour-legend-details > summary::-webkit-details-marker { display: none; }
 .colour-legend-details .colour-legend { margin-top: 0; border: none; background: transparent; }
 .pdf-external-wrap { margin: 0 0 0.5rem; font-size: 0.9rem; }
@@ -2679,7 +2684,8 @@ body.standalone-viz-page #viz-open-new-tab { display: none !important; }
 .document-clear-filters { padding: 0.38rem 0.8rem; border: 1px solid #8b7355; border-radius: 4px; background: #fffef9; color: #4a5568; font-family: inherit; font-size: 0.82rem; cursor: pointer; line-height: 1.2; }
 .document-clear-filters:hover { background: #e8e4dc; }
 .document-text-content .doc-entry.doc-gap { margin-right: 0; }
-.document-text-content .doc-entry.dimmed { color: #999 !important; opacity: 0.4 !important; }
+.document-text-content.filter-active .doc-entry.dimmed { color: #999 !important; opacity: 0.4 !important; }
+.document-text-content:not(.filter-active) .doc-entry.dimmed { color: inherit !important; opacity: 1 !important; }
 .document-text-content.filter-active .doc-entry { color: #aaa !important; opacity: 0.25 !important; }
 .document-text-content.filter-active .doc-entry.filter-match { opacity: 1 !important; color: inherit !important; }
 .document-text-content.filter-active .doc-entry.doc-entry-highlight-brief { opacity: 1 !important; color: inherit !important; }
@@ -5150,7 +5156,7 @@ def _intro_tab() -> str:
   </section>
   <section class="homepage-section">
     <div class="intro-dual-cta">
-      <button type="button" class="intro-cta-btn" data-i18n="intro_go_lab_btn" onclick="showTab('tab-home');">All Documents</button>
+      <button type="button" class="intro-cta-btn" data-i18n="intro_go_lab_btn" onclick="showTab('tab-home'); if (typeof history !== 'undefined' && history.replaceState) history.replaceState(null, '', '#tab-home');">Open Research Lab</button>
       <button type="button" class="intro-cta-btn secondary" data-i18n="intro_go_docs_btn" onclick="openFirstDocumentTab();">Individual Documents</button>
     </div>
   </section>
@@ -5844,7 +5850,7 @@ def _doc_tab(
           <select id="table-fram-{doc_id}" class="comparison-table-fram" data-tab="{doc_id}"><option value="" data-i18n="table_all_framings">All ideological layers</option>{fram_opts}</select>
         </div>
         <div class="comparison-toolbar-actions">
-          <button type="button" class="comparison-export-json" data-doc-id="{html_module.escape(doc_id)}" data-i18n="export_comparison_json">Export JSON</button>
+          <button type="button" class="comparison-export-json" data-doc-id="{html_module.escape(doc_id)}" data-i18n="export_comparison_json" data-i18n-title="export_comparison_json_title" title="Download aligned comparison rows for this document as JSON">Export table as JSON</button>
           <button type="button" class="comparison-table-clear" data-tab="{doc_id}" data-i18n="clear_filters">Clear filters</button>
         </div>
       </div>
@@ -6902,6 +6908,12 @@ function categoryMatch(spanCat, filterVal) {
   if (sc.toLowerCase() === fc.toLowerCase()) return true;
   return false;
 }
+function illuminatorFilterIsActive(catFilter, framFilter, search) {
+  if (search) return true;
+  var c = catFilter != null ? String(catFilter).trim() : '';
+  var f = framFilter != null ? String(framFilter).trim() : '';
+  return !!(c && c !== 'All') || !!(f && f !== 'All');
+}
 function evaluateSegmentFilters(seg, search, catFilter, framFilter, colourBy) {
   var cat = seg.cat || '', fram = seg.fram || '', humanCat = seg.humanCat || '', humanFram = seg.humanFram || '';
   var bothMatch = categoryMatch(cat, humanCat) && framingMatch(fram, humanFram);
@@ -6914,8 +6926,17 @@ function evaluateSegmentFilters(seg, search, catFilter, framFilter, colourBy) {
   var passSearch = !search || eng.indexOf(search) !== -1 || rus.indexOf(search) !== -1 || panel.indexOf(search) !== -1;
   /* Highlight only text that actually appears in this panel (avoid yellow on RU when only EN matched). */
   var passSearchInPanel = !search || panel.indexOf(search) !== -1;
-  var passCat = !catFilter || catFilter === 'All' || (colourBy === 'both' ? (bothMatch && categoryMatch(cat, catFilter)) : categoryMatch(effCat, catFilter));
-  var passFram = !framFilter || framFilter === 'All' || (colourBy === 'both' ? (bothMatch && framingMatch(fram, framFilter)) : framingMatch(effFram, framFilter));
+  /* Visibility: when tinting by Both, match if either human or AI label fits (align with comparison table). */
+  var passCat = !catFilter || catFilter === 'All' || (
+    colourBy === 'both'
+      ? (categoryMatch(cat, catFilter) || categoryMatch(humanCat, catFilter))
+      : categoryMatch(effCat, catFilter)
+  );
+  var passFram = !framFilter || framFilter === 'All' || (
+    colourBy === 'both'
+      ? (framingMatch(fram, framFilter) || framingMatch(humanFram, framFilter))
+      : framingMatch(effFram, framFilter)
+  );
   var visible = passSearch && passCat && passFram;
   var useCatHighlight = catFilter !== '' && (catFilter === 'All' || (colourBy === 'both' ? (bothMatch && categoryMatch(cat, catFilter)) : categoryMatch(effCat, catFilter)));
   var useFramColour = framFilter !== '' && (framFilter === 'All' || (colourBy === 'both' ? (bothMatch && framingMatch(fram, framFilter)) : framingMatch(effFram, framFilter)));
@@ -7350,9 +7371,9 @@ function applyDocumentSearchAndFilter(tid) {
   var search = (searchEl && searchEl.value) ? searchEl.value.trim().toLowerCase() : '';
   var catFilter = catEl ? catEl.value : '';
   var framFilter = framEl ? framEl.value : '';
-  var hasFilter = (catFilter || framFilter || search);
-  containerEng.classList.toggle('filter-active', !!hasFilter);
-  containerRus.classList.toggle('filter-active', !!hasFilter);
+  var hasFilter = illuminatorFilterIsActive(catFilter, framFilter, search);
+  containerEng.classList.toggle('filter-active', hasFilter);
+  containerRus.classList.toggle('filter-active', hasFilter);
   function applyToSpan(el) {
     var cat = el.getAttribute('data-category') || '', fram = el.getAttribute('data-framing') || '';
     var entryEng = el.getAttribute('data-entry-eng') || '';
@@ -7991,8 +8012,6 @@ function onSectionClickToView(tid, rowIndex, triggerEl, opts) {
       buildDocumentTextView(tid);
     }
   }
-  if (containerEng) containerEng.classList.remove('filter-active');
-  if (containerRus) containerRus.classList.remove('filter-active');
   containerEng = document.getElementById('doc-text-eng-' + tid);
   containerRus = document.getElementById('doc-text-rus-' + tid);
   if (!containerEng || !containerRus) return;
@@ -9954,8 +9973,9 @@ document.addEventListener('DOMContentLoaded', function() {
       }
       return;
     }
-    if (e.target.classList.contains('comparison-export-json')) {
-      var docId = e.target.getAttribute('data-doc-id');
+    var exportBtn = e.target.closest && e.target.closest('.comparison-export-json[data-doc-id]');
+    if (exportBtn) {
+      var docId = exportBtn.getAttribute('data-doc-id');
       var el = docId ? document.getElementById('comparison-export-' + docId) : null;
       if (!el || !el.textContent) return;
       try {
@@ -9967,6 +9987,9 @@ document.addEventListener('DOMContentLoaded', function() {
         a.click();
         document.body.removeChild(a);
         URL.revokeObjectURL(a.href);
+        var prevTitle = exportBtn.getAttribute('title') || '';
+        exportBtn.setAttribute('title', (typeof t === 'function' ? t('export_comparison_json') : 'Export table as JSON') + ' — downloaded');
+        setTimeout(function() { exportBtn.setAttribute('title', prevTitle); }, 2200);
       } catch (err) {}
       return;
     }
