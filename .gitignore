@@ -3,6 +3,7 @@ data/input/
 data/ground_truth/
 data/output/*.html
 data/output/*.json
+data/output/*.png
 
 # Tooling
 .pytest_cache/
