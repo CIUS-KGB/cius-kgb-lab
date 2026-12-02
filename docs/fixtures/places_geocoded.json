@@ -2,7 +2,7 @@
   "places": [
     {
       "name": "Ukraine",
-      "count": 75,
+      "count": 273,
       "coords": [
         48.3794,
         31.1656
@@ -10,17 +10,8 @@
       "source": "static"
     },
     {
-      "name": "Kyiv",
-      "count": 70,
-      "coords": [
-        50.4501,
-        30.5234
-      ],
-      "source": "static"
-    },
-    {
       "name": "Soviet Union",
-      "count": 69,
+      "count": 141,
       "coords": [
         61.5,
         69.0
@@ -28,8 +19,17 @@
       "source": "static"
     },
     {
+      "name": "Kyiv",
+      "count": 140,
+      "coords": [
+        50.4501,
+        30.5234
+      ],
+      "source": "static"
+    },
+    {
       "name": "United States",
-      "count": 56,
+      "count": 88,
       "coords": [
         39.8283,
         -98.5795
@@ -38,7 +38,7 @@
     },
     {
       "name": "Odesa",
-      "count": 43,
+      "count": 86,
       "coords": [
         46.4825,
         30.7233
@@ -47,7 +47,7 @@
     },
     {
       "name": "Canada",
-      "count": 35,
+      "count": 85,
       "coords": [
         56.1304,
         -106.3468
@@ -56,7 +56,7 @@
     },
     {
       "name": "Kharkiv",
-      "count": 32,
+      "count": 63,
       "coords": [
         49.9935,
         36.2304
@@ -65,7 +65,7 @@
     },
     {
       "name": "Lviv",
-      "count": 30,
+      "count": 60,
       "coords": [
         49.8397,
         24.0297
@@ -74,7 +74,7 @@
     },
     {
       "name": "Donetsk",
-      "count": 25,
+      "count": 50,
       "coords": [
         48.0159,
         37.8029
@@ -82,20 +82,56 @@
       "source": "static"
     },
     {
-      "name": "United Kingdom",
-      "count": 18,
+      "name": "Zaporizhzhia",
+      "count": 36,
       "coords": [
-        55.3781,
-        -3.436
+        47.8388,
+        35.1396
       ],
       "source": "static"
     },
     {
-      "name": "Zaporizhzhia",
+      "name": "France",
+      "count": 24,
+      "coords": [
+        46.2276,
+        2.2137
+      ],
+      "source": "static"
+    },
+    {
+      "name": "Kherson",
+      "count": 20,
+      "coords": [
+        46.6354,
+        32.6169
+      ],
+      "source": "static"
+    },
+    {
+      "name": "Simferopol",
       "count": 18,
       "coords": [
-        47.8388,
-        35.1396
+        44.9521,
+        34.1024
+      ],
+      "source": "static"
+    },
+    {
+      "name": "Japan",
+      "count": 16,
+      "coords": [
+        36.2048,
+        138.2529
+      ],
+      "source": "static"
+    },
+    {
+      "name": "Toronto",
+      "count": 16,
+      "coords": [
+        43.6532,
+        -79.3832
       ],
       "source": "static"
     },
@@ -109,53 +145,8 @@
       "source": "static"
     },
     {
-      "name": "France",
-      "count": 12,
-      "coords": [
-        46.2276,
-        2.2137
-      ],
-      "source": "static"
-    },
-    {
-      "name": "Kherson",
-      "count": 10,
-      "coords": [
-        46.6354,
-        32.6169
-      ],
-      "source": "static"
-    },
-    {
-      "name": "Dnipro",
-      "count": 9,
-      "coords": [
-        48.4647,
-        35.0462
-      ],
-      "source": "static"
-    },
-    {
-      "name": "Simferopol",
-      "count": 9,
-      "coords": [
-        44.9521,
-        34.1024
-      ],
-      "source": "static"
-    },
-    {
-      "name": "Japan",
-      "count": 8,
-      "coords": [
-        36.2048,
-        138.2529
-      ],
-      "source": "static"
-    },
-    {
       "name": "Moscow",
-      "count": 8,
+      "count": 15,
       "coords": [
         55.7558,
         37.6173
@@ -163,11 +154,56 @@
       "source": "static"
     },
     {
-      "name": "Toronto",
+      "name": "Ivano-Frankivsk",
+      "count": 13,
+      "coords": [
+        48.9226,
+        24.7111
+      ],
+      "source": "static"
+    },
+    {
+      "name": "Dnipro",
+      "count": 10,
+      "coords": [
+        48.4647,
+        35.0462
+      ],
+      "source": "static"
+    },
+    {
+      "name": "Australia",
       "count": 8,
       "coords": [
-        43.6532,
-        -79.3832
+        -25.2744,
+        133.7751
+      ],
+      "source": "static"
+    },
+    {
+      "name": "Khmelnytskyi",
+      "count": 8,
+      "coords": [
+        49.4228,
+        26.9871
+      ],
+      "source": "static"
+    },
+    {
+      "name": "Turkey",
+      "count": 8,
+      "coords": [
+        38.9637,
+        35.2433
+      ],
+      "source": "static"
+    },
+    {
+      "name": "Vinnytsia",
+      "count": 8,
+      "coords": [
+        49.2328,
+        28.4681
       ],
       "source": "static"
     },
@@ -181,20 +217,11 @@
       "source": "static"
     },
     {
-      "name": "Ivano-Frankivsk",
+      "name": "Zhytomyr",
       "count": 7,
       "coords": [
-        48.9226,
-        24.7111
-      ],
-      "source": "static"
-    },
-    {
-      "name": "Mariupol",
-      "count": 7,
-      "coords": [
-        47.0971,
-        37.5434
+        50.2547,
+        28.6587
       ],
       "source": "static"
     },
@@ -208,15 +235,6 @@
       "source": "static"
     },
     {
-      "name": "Luhansk",
-      "count": 6,
-      "coords": [
-        48.5671,
-        39.3171
-      ],
-      "source": "static"
-    },
-    {
       "name": "Pavlohrad",
       "count": 6,
       "coords": [
@@ -226,29 +244,47 @@
       "source": "static"
     },
     {
-      "name": "Australia",
-      "count": 4,
+      "name": "England",
+      "count": 5,
       "coords": [
-        -25.2744,
-        133.7751
+        52.3555,
+        -1.1743
       ],
       "source": "static"
     },
     {
-      "name": "Khmelnytskyi",
-      "count": 4,
+      "name": "United Kingdom",
+      "count": 5,
       "coords": [
-        49.4228,
-        26.9871
+        55.3781,
+        -3.436
       ],
       "source": "static"
     },
     {
-      "name": "Kropyvnytskyi",
+      "name": "Belgium",
       "count": 4,
       "coords": [
-        48.5132,
-        32.2597
+        50.5039,
+        4.4699
+      ],
+      "source": "static"
+    },
+    {
+      "name": "Chernivtsi",
+      "count": 4,
+      "coords": [
+        48.2917,
+        25.9352
+      ],
+      "source": "static"
+    },
+    {
+      "name": "Kryvyi Rih",
+      "count": 4,
+      "coords": [
+        47.9105,
+        33.3918
       ],
       "source": "static"
     },
@@ -262,24 +298,6 @@
       "source": "static"
     },
     {
-      "name": "Turkey",
-      "count": 4,
-      "coords": [
-        38.9637,
-        35.2433
-      ],
-      "source": "static"
-    },
-    {
-      "name": "Vinnytsia",
-      "count": 4,
-      "coords": [
-        49.2328,
-        28.4681
-      ],
-      "source": "static"
-    },
-    {
       "name": "Washington",
       "count": 4,
       "coords": [
@@ -289,29 +307,20 @@
       "source": "static"
     },
     {
-      "name": "Zhytomyr",
-      "count": 4,
-      "coords": [
-        50.2547,
-        28.6587
-      ],
-      "source": "static"
-    },
-    {
-      "name": "Chernivtsi",
-      "count": 3,
-      "coords": [
-        48.2917,
-        25.9352
-      ],
-      "source": "static"
-    },
-    {
-      "name": "Moldova",
+      "name": "Moldavian SSR",
       "count": 3,
       "coords": [
         47.4116,
         28.3699
+      ],
+      "source": "static"
+    },
+    {
+      "name": "Rivne",
+      "count": 3,
+      "coords": [
+        50.6199,
+        26.2516
       ],
       "source": "static"
     },
@@ -325,11 +334,11 @@
       "source": "static"
     },
     {
-      "name": "Belgium",
+      "name": "Berdychiv",
       "count": 2,
       "coords": [
-        50.5039,
-        4.4699
+        49.8942,
+        28.5953
       ],
       "source": "static"
     },
@@ -352,6 +361,15 @@
       "source": "static"
     },
     {
+      "name": "Jerusalem",
+      "count": 2,
+      "coords": [
+        31.7683,
+        35.2137
+      ],
+      "source": "static"
+    },
+    {
       "name": "Krasnosillia",
       "count": 2,
       "coords": [
@@ -361,11 +379,29 @@
       "source": "static"
     },
     {
-      "name": "Kryvyi Rih",
+      "name": "Montreal",
       "count": 2,
       "coords": [
-        47.9105,
-        33.3918
+        45.5017,
+        -73.5673
+      ],
+      "source": "static"
+    },
+    {
+      "name": "Munich",
+      "count": 2,
+      "coords": [
+        48.1351,
+        11.582
+      ],
+      "source": "static"
+    },
+    {
+      "name": "Romania",
+      "count": 2,
+      "coords": [
+        45.9432,
+        24.9668
       ],
       "source": "static"
     },
@@ -379,15 +415,6 @@
       "source": "static"
     },
     {
-      "name": "Berdychiv",
-      "count": 1,
-      "coords": [
-        49.8942,
-        28.5953
-      ],
-      "source": "static"
-    },
-    {
       "name": "Edmonton",
       "count": 1,
       "coords": [
@@ -397,38 +424,11 @@
       "source": "static"
     },
     {
-      "name": "Jerusalem",
-      "count": 1,
-      "coords": [
-        31.7683,
-        35.2137
-      ],
-      "source": "static"
-    },
-    {
       "name": "Lutsk",
       "count": 1,
       "coords": [
         50.7472,
         25.3254
-      ],
-      "source": "static"
-    },
-    {
-      "name": "Montreal",
-      "count": 1,
-      "coords": [
-        45.5017,
-        -73.5673
-      ],
-      "source": "static"
-    },
-    {
-      "name": "Munich",
-      "count": 1,
-      "coords": [
-        48.1351,
-        11.582
       ],
       "source": "static"
     },
@@ -460,15 +460,6 @@
       "source": "static"
     },
     {
-      "name": "Rivne",
-      "count": 1,
-      "coords": [
-        50.6199,
-        26.2516
-      ],
-      "source": "static"
-    },
-    {
       "name": "Winnipeg",
       "count": 1,
       "coords": [
@@ -478,8 +469,8 @@
       "source": "static"
     },
     {
-      "name": "India",
-      "count": 10,
+      "name": "UKRAINE",
+      "count": 16,
       "coords": null,
       "source": "pending"
     },
@@ -490,24 +481,12 @@
       "source": "pending"
     },
     {
-      "name": "China",
-      "count": 1,
-      "coords": null,
-      "source": "pending"
-    },
-    {
-      "name": "Israel",
-      "count": 1,
-      "coords": null,
-      "source": "pending"
-    },
-    {
       "name": "Poltava",
-      "count": 1,
+      "count": 2,
       "coords": null,
       "source": "pending"
     }
   ],
-  "total_geocoded": 53,
-  "total_failed": 5
+  "total_geocoded": 52,
+  "total_failed": 3
 }

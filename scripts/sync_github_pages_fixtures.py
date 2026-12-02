@@ -28,7 +28,6 @@ SYNC_PAIRS: Tuple[Tuple[Path, Path], ...] = (
     (ROOT / "data" / "output" / "comparison_results.json", ROOT / "docs" / "fixtures" / "comparison_results.json"),
     (ROOT / "data" / "output" / "places_geocoded.json", ROOT / "docs" / "fixtures" / "places_geocoded.json"),
     (ROOT / "data" / "output" / "places_extracted.json", ROOT / "docs" / "fixtures" / "places_extracted.json"),
-    (ROOT / "data" / "output" / "bilingual_alignments.json", ROOT / "docs" / "fixtures" / "bilingual_alignments.json"),
     (
         ROOT / "data" / "experiments" / "exp_b_free_segment" / "pipeline_output" / "comparison_results.json",
         ROOT / "docs" / "fixtures" / "comparison_results_experiment_b.json",

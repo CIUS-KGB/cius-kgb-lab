@@ -13,16 +13,6 @@ def normalize_segment_for_search(segment: str) -> str:
     return " ".join((segment or "").split())
 
 
-_ELLIPSIS_MARK = re.compile(r"\[\s*(?:\.\.\.|…)\s*\]")
-
-
-def _without_ellipsis_markers(text: str) -> str:
-    if not text:
-        return ""
-    collapsed = _ELLIPSIS_MARK.sub(" ", text)
-    return normalize_segment_for_search(collapsed)
-
-
 def segment_search_candidates(row: Dict[str, Any], entry_key: str) -> List[str]:
     seen: Set[str] = set()
     out: List[str] = []
@@ -35,15 +25,6 @@ def segment_search_candidates(row: Dict[str, Any], entry_key: str) -> List[str]:
         out.append(t)
 
     add(str(row.get(entry_key) or ""))
-    primary_raw = (row.get(entry_key) or "").strip()
-    if primary_raw and _ELLIPSIS_MARK.search(primary_raw):
-        add(_without_ellipsis_markers(primary_raw))
-        for agent in ("нами ", "Onami ", "by us ", "By us "):
-            if primary_raw.startswith(agent):
-                add(primary_raw[len(agent) :].strip())
-            collapsed = _without_ellipsis_markers(primary_raw)
-            if collapsed.startswith(agent.strip() + " "):
-                add(collapsed[len(agent.strip()) + 1 :].strip())
     other_key = "entry_rus" if entry_key == "entry_eng" else "entry_eng"
     add(str(row.get(other_key) or ""))
     add(str(row.get("context") or ""))
@@ -82,26 +63,6 @@ def segment_occurrences(full_text: str, segment: str) -> List[Tuple[int, str]]:
                 break
             out.append((idx, norm))
             pos = idx + max(1, len(norm))
-    if out:
-        return out
-    if _ELLIPSIS_MARK.search(seg):
-        chunks = [
-            normalize_segment_for_search(c)
-            for c in _ELLIPSIS_MARK.split(seg)
-            if c and normalize_segment_for_search(c)
-        ]
-        if len(chunks) >= 2:
-            try:
-                head, tail = chunks[0], chunks[-1]
-                pattern = (
-                    re.escape(head)
-                    + r".{0,500}?"
-                    + re.escape(tail)
-                )
-                for m in re.finditer(pattern, full_text, re.IGNORECASE | re.DOTALL):
-                    out.append((m.start(), m.group(0)))
-            except Exception:
-                pass
     if out:
         return out
     try:

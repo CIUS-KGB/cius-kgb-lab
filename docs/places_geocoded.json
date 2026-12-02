@@ -2,7 +2,7 @@
   "places": [
     {
       "name": "Ukraine",
-      "count": 75,
+      "count": 76,
       "coords": [
         48.3794,
         31.1656
@@ -10,17 +10,8 @@
       "source": "static"
     },
     {
-      "name": "Kyiv",
-      "count": 70,
-      "coords": [
-        50.4501,
-        30.5234
-      ],
-      "source": "static"
-    },
-    {
       "name": "Soviet Union",
-      "count": 69,
+      "count": 70,
       "coords": [
         61.5,
         69.0
@@ -28,8 +19,17 @@
       "source": "static"
     },
     {
+      "name": "Kyiv",
+      "count": 69,
+      "coords": [
+        50.4501,
+        30.5234
+      ],
+      "source": "static"
+    },
+    {
       "name": "United States",
-      "count": 56,
+      "count": 52,
       "coords": [
         39.8283,
         -98.5795
@@ -370,6 +370,15 @@
       "source": "static"
     },
     {
+      "name": "Montreal",
+      "count": 2,
+      "coords": [
+        45.5017,
+        -73.5673
+      ],
+      "source": "static"
+    },
+    {
       "name": "Yuzhny",
       "count": 2,
       "coords": [
@@ -411,15 +420,6 @@
       "coords": [
         50.7472,
         25.3254
-      ],
-      "source": "static"
-    },
-    {
-      "name": "Montreal",
-      "count": 1,
-      "coords": [
-        45.5017,
-        -73.5673
       ],
       "source": "static"
     },
